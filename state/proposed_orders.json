@@ -1,32 +1,32 @@
 [
   {
     "side": "buy",
-    "ticker": "AAPL",
-    "shares": 22.2602,
-    "reason": "RE-ENTRY (new cycle) (score +5)"
-  },
-  {
-    "side": "buy",
     "ticker": "V",
-    "shares": 18.5799,
+    "shares": 18.6268,
     "reason": "RE-ENTRY (new cycle) (score +3)"
   },
   {
     "side": "buy",
     "ticker": "LLY",
-    "shares": 5.732,
+    "shares": 5.7277,
     "reason": "RE-ENTRY (new cycle) (score +3)"
   },
   {
     "side": "buy",
-    "ticker": "XLP",
-    "shares": 86.1154,
+    "ticker": "XLV",
+    "shares": 43.5693,
+    "reason": "RE-ENTRY (new cycle) (score +2)"
+  },
+  {
+    "side": "buy",
+    "ticker": "XLY",
+    "shares": 66.3917,
     "reason": "RE-ENTRY (new cycle) (score +3)"
   },
   {
     "side": "buy",
     "ticker": "XLU",
-    "shares": 182.5102,
+    "shares": 183.3392,
     "reason": "RE-ENTRY (new cycle) (score +2)"
   }
 ]

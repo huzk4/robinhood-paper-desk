@@ -31,32 +31,32 @@
   "proposed_orders": [
     {
       "side": "buy",
-      "ticker": "AAPL",
-      "shares": 22.2602,
-      "reason": "RE-ENTRY (new cycle) (score +5)"
-    },
-    {
-      "side": "buy",
       "ticker": "V",
-      "shares": 18.5799,
+      "shares": 18.6268,
       "reason": "RE-ENTRY (new cycle) (score +3)"
     },
     {
       "side": "buy",
       "ticker": "LLY",
-      "shares": 5.732,
+      "shares": 5.7277,
       "reason": "RE-ENTRY (new cycle) (score +3)"
     },
     {
       "side": "buy",
-      "ticker": "XLP",
-      "shares": 86.1154,
+      "ticker": "XLV",
+      "shares": 43.5693,
+      "reason": "RE-ENTRY (new cycle) (score +2)"
+    },
+    {
+      "side": "buy",
+      "ticker": "XLY",
+      "shares": 66.3917,
       "reason": "RE-ENTRY (new cycle) (score +3)"
     },
     {
       "side": "buy",
       "ticker": "XLU",
-      "shares": 182.5102,
+      "shares": 183.3392,
       "reason": "RE-ENTRY (new cycle) (score +2)"
     }
   ],
@@ -65,8 +65,8 @@
       "total": 5,
       "trend": 2,
       "momentum": 2,
-      "action": "RE-ENTRY (new cycle)",
-      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
+      "action": "WAIT (do not chase)",
+      "rationale": "Healthy trend but no fresh entry trigger."
     },
     "MSFT": {
       "total": -1,
@@ -76,39 +76,39 @@
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "NVDA": {
-      "total": -3,
-      "trend": -2,
-      "momentum": -2,
-      "action": "STAY OUT / AVOID",
-      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
-    },
-    "AMZN": {
-      "total": 1,
-      "trend": 1,
-      "momentum": -1,
-      "action": "HOLD / OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
-    },
-    "GOOGL": {
       "total": -2,
       "trend": -2,
       "momentum": -1,
       "action": "STAY OUT / AVOID",
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
-    "META": {
-      "total": 0,
-      "trend": -1,
-      "momentum": 0,
-      "action": "STAY OUT / AVOID",
-      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
+    "AMZN": {
+      "total": 2,
+      "trend": 2,
+      "momentum": -1,
+      "action": "HOLD / OBSERVE",
+      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
-    "TSLA": {
-      "total": 3,
-      "trend": 0,
-      "momentum": 2,
+    "GOOGL": {
+      "total": 1,
+      "trend": -1,
+      "momentum": 1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+    },
+    "META": {
+      "total": 1,
+      "trend": -1,
+      "momentum": 1,
+      "action": "OBSERVE",
+      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+    },
+    "TSLA": {
+      "total": 4,
+      "trend": 1,
+      "momentum": 2,
+      "action": "WAIT (do not chase)",
+      "rationale": "Healthy trend but no fresh entry trigger."
     },
     "AVGO": {
       "total": -3,
@@ -135,8 +135,8 @@
       "total": -2,
       "trend": -1,
       "momentum": -2,
-      "action": "RE-ENTRY (new cycle)",
-      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
+      "action": "STAY OUT / AVOID",
+      "rationale": "Negative structure and momentum, no signs of turning."
     },
     "XOM": {
       "total": -1,
@@ -174,30 +174,30 @@
       "rationale": "Negative structure and momentum, no signs of turning."
     },
     "QQQ": {
-      "total": -2,
+      "total": 0,
       "trend": -1,
-      "momentum": -2,
-      "action": "STAY OUT / AVOID",
-      "rationale": "Negative structure and momentum, no signs of turning."
+      "momentum": 0,
+      "action": "OBSERVE",
+      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "IWM": {
-      "total": -1,
+      "total": 1,
       "trend": 0,
-      "momentum": -2,
+      "momentum": 0,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "RSP": {
-      "total": 2,
+      "total": 1,
       "trend": 2,
-      "momentum": -1,
+      "momentum": -2,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLK": {
-      "total": -2,
+      "total": -1,
       "trend": -1,
-      "momentum": -2,
+      "momentum": -1,
       "action": "STAY OUT / AVOID",
       "rationale": "Negative structure and momentum, no signs of turning."
     },
@@ -219,13 +219,13 @@
       "total": 2,
       "trend": 2,
       "momentum": -1,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "action": "RE-ENTRY (new cycle)",
+      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
     },
     "XLI": {
-      "total": -2,
+      "total": 0,
       "trend": -1,
-      "momentum": -2,
+      "momentum": 0,
       "action": "STAY OUT / AVOID",
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
@@ -233,15 +233,15 @@
       "total": 3,
       "trend": 2,
       "momentum": 0,
-      "action": "RE-ENTRY (new cycle)",
-      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
+      "action": "OBSERVE",
+      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLY": {
       "total": 3,
       "trend": 2,
       "momentum": 0,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "action": "RE-ENTRY (new cycle)",
+      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
     },
     "XLU": {
       "total": 2,
@@ -265,9 +265,9 @@
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "TLT": {
-      "total": 2,
+      "total": 3,
       "trend": 0,
-      "momentum": 1,
+      "momentum": 2,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
@@ -275,179 +275,178 @@
       "total": -3,
       "trend": -2,
       "momentum": -2,
-      "action": "TACTICAL REBOUND (counter-trend)",
-      "rationale": "Rebound signals within a death-cross: tactical trade, NOT a new cycle."
+      "action": "STAY OUT / AVOID",
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     }
   },
   "headlines": [
     {
       "ticker": "AAPL",
-      "title": "Apple gains smartphone share as memory crunch squeezes budget Android phones",
-      "publisher": "Yahoo Finance",
-      "published": "2026-11-27T13:41:24Z",
-      "link": "https://finance.yahoo.com/technology/article/apple-gains-smartphone-share-as-memory-crunch-squeezes-budget-android-phones-134124966.html"
+      "title": "Is Jensen Huang's week in Washington a clearing event?",
+      "publisher": "Yahoo Finance Video",
+      "published": "2026-11-30T18:55:17Z",
+      "link": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html"
     },
     {
       "ticker": "AAPL",
-      "title": "Apple Is Beating the Rest of the \"Magnificent Seven\" in 2026. Can It Do It Again in 2027?",
-      "publisher": "Motley Fool",
-      "published": "2026-11-28T01:19:10Z",
-      "link": "https://www.fool.com/investing/2026/11/27/apple-is-beating-the-rest-of-the-magnificent-seven-in-2026-can-it-do-it-again-in-2027/"
+      "title": "Analysis-US investors seek protection from market falls as tech risks multiply\u200b",
+      "publisher": "Reuters",
+      "published": "2026-12-01T10:03:42Z",
+      "link": "https://finance.yahoo.com/markets/options/articles/analysis-us-investors-seek-protection-100342777.html"
     },
     {
       "ticker": "AAPL",
-      "title": "Vanguard's Growth ETF Has 3 Stocks Making Up More Than a Third of It. Only 1 Has Held Up in the Tech Sell-Off.",
+      "title": "Warren Buffett's Berkshire Hathaway Holds These 2 Tech Stocks. Should You Buy Them?",
       "publisher": "Motley Fool",
-      "published": "2026-11-28T01:09:02Z",
-      "link": "https://www.fool.com/investing/2026/11/27/vanguard-s-growth-etf-has-3-stocks-making-up-more-than-a-third-of-it-only-1-has-held-up-in-the-tech-sell-off/"
+      "published": "2026-12-01T09:35:02Z",
+      "link": "https://www.fool.com/investing/2026/12/01/warren-buffett-berkshire-hathaway-hold-tech-stocks-should-you-buy-apple-alphabet/"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Is Jensen Huang's week in Washington a clearing event?",
+      "publisher": "Yahoo Finance Video",
+      "published": "2026-11-30T18:55:17Z",
+      "link": "https://finance.yahoo.com/video/is-jensen-huangs-week-in-washington-a-clearing-event-185517801.html"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Could Tesla's China exposure be a roadblock to possible SpaceX merger?",
+      "publisher": "Yahoo Finance Video",
+      "published": "2026-11-30T18:12:41Z",
+      "link": "https://finance.yahoo.com/video/could-teslas-china-exposure-be-a-roadblock-to-possible-spacex-merger-181241998.html"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Most Asian stocks rise as traders build on tech rebound",
+      "publisher": "AFP",
+      "published": "2026-12-01T08:30:57Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html"
     },
     {
       "ticker": "HD",
-      "title": "The Dividend Portfolio It Takes to Pay $85,000 a Year",
+      "title": "President Donald Trump's Investment Team Dumped Home Depot in September and Purchased Shares of Nvidia on 4 Separate Occasions",
+      "publisher": "Motley Fool",
+      "published": "2026-12-01T09:26:02Z",
+      "link": "https://www.fool.com/investing/2026/12/01/donald-trump-investment-team-dumped-home-depot-in-september-purchased-nvidia-on-4-separate-occasions/"
+    },
+    {
+      "ticker": "HD",
+      "title": "Home Depot (HD) Names New CEO CFO And COO",
+      "publisher": "Simply Wall St.",
+      "published": "2026-11-30T23:20:15Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-names-ceo-232015629.html"
+    },
+    {
+      "ticker": "HD",
+      "title": "Want $21,000 In Passive Income? Invest $120,000 In Each of These 5 Dividend Stocks",
       "publisher": "24/7 Wall St.",
-      "published": "2026-11-27T14:47:52Z",
-      "link": "https://247wallst.com/investing/2026/11/27/the-dividend-portfolio-it-takes-to-pay-85000-a-year/"
-    },
-    {
-      "ticker": "HD",
-      "title": "George Soros, Ken Fisher and 3 Other Big Funds Sold KKR Last Quarter, While 8 Bought. Who\u2019s Right?",
-      "publisher": "TIKR",
-      "published": "2026-11-27T12:53:38Z",
-      "link": "https://www.tikr.com/blog/george-soros-ken-fisher-and-3-other-big-funds-sold-kkr-last-quarter-while-8-bought-whos-right?ref=yahoofinance&tlnk=yf-261127-5wccm654"
-    },
-    {
-      "ticker": "HD",
-      "title": "Black Friday Deals, Record Online Sales Put These ETFs in Focus",
-      "publisher": "Zacks",
-      "published": "2026-11-27T12:00:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/black-friday-deals-record-online-120000267.html"
+      "published": "2026-11-30T21:47:05Z",
+      "link": "https://247wallst.com/investing/2026/11/30/want-21000-in-passive-income-invest-120000-in-each-of-these-5-dividend-stocks/"
     },
     {
       "ticker": "COST",
-      "title": "Black Friday Push Could Be A Big Moment For Costco Stock (COST)",
-      "publisher": "Simply Wall St.",
-      "published": "2026-11-28T00:13:31Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/black-friday-push-could-big-001331089.html"
-    },
-    {
-      "ticker": "COST",
-      "title": "Costco (COST) Rises Yet Lags Behind Market: Some Facts Worth Knowing",
-      "publisher": "Zacks",
-      "published": "2026-11-27T21:45:03Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-rises-yet-lags-214503212.html"
-    },
-    {
-      "ticker": "COST",
-      "title": "Wall Street Gravitates To Reliable Retailer Costco In Rocky Market. But This Test Looms.",
-      "publisher": "Investor's Business Daily",
-      "published": "2026-11-27T18:14:58Z",
-      "link": "https://www.investors.com/research/ibd-stock-analysis/costco-stock-sp-500-retailer-breaks-out-market-breaks-down/?src=A00220&yptr=yahoo"
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Stocks snap from a $6 trillion washout to a $3.5 trillion surge as Nvidia, Micron, and SpaceX bounce back",
-      "publisher": "Yahoo Finance",
-      "published": "2026-11-27T15:12:18Z",
-      "link": "https://finance.yahoo.com/markets/article/stocks-snap-from-a-6-trillion-washout-to-a-3-trillion-surge-as-nvidia-micron-and-spacex-bounce-back-151218930.html"
-    },
-    {
-      "ticker": "NVDA",
-      "title": "Why this portfolio manager says investors should 'avoid the neoclouds'",
-      "publisher": "Yahoo Finance Video",
-      "published": "2026-11-27T16:00:03Z",
-      "link": "https://finance.yahoo.com/video/why-this-portfolio-manager-says-investors-should-avoid-the-neoclouds-160003179.html"
-    },
-    {
-      "ticker": "NVDA",
-      "title": "PacSun CEO talks brand resurgence, holiday shopping season boom",
-      "publisher": "Yahoo Finance Video",
-      "published": "2026-11-27T15:43:16Z",
-      "link": "https://finance.yahoo.com/video/pacsun-ceo-talks-brand-resurgence-holiday-shopping-season-boom-154316985.html"
-    },
-    {
-      "ticker": "TSLA",
-      "title": "SpaceX, Tesla have had a bumpy 2026 thus far: What to know",
-      "publisher": "Yahoo Finance Video",
-      "published": "2026-11-27T14:58:49Z",
-      "link": "https://finance.yahoo.com/video/spacex-tesla-have-had-a-bumpy-2026-thus-far-what-to-know-145849441.html"
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Zero To Sixty: Tesla Cybercab Fleet Tops 1,000 In Texas, Lucid Starts Fully Driverless Tests And Chinese EV Maker Posts Stronger Margins",
-      "publisher": "Stocktwits",
-      "published": "2026-11-28T00:12:27Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/zero-to-sixty-tesla-cybercab-fleet-tops-1-000-in-texas-lucid-starts-fully-driverless-tests-and-chinese-ev-maker-posts-stronger-margins/cNRRKv9R9Vl"
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Texas Is Racing to Approve SpaceX\u2019s $24 Billion Starbase Data Center Before Its New Governor Can Halt It",
-      "publisher": "TIKR",
-      "published": "2026-11-27T23:20:02Z",
-      "link": "https://www.tikr.com/blog/texas-is-racing-to-approve-spacexs-24-billion-starbase-data-center-before-its-new-governor-can-halt-it?ref=yahoofinance&tlnk=yf-261127-5cjgmqwx"
-    },
-    {
-      "ticker": "AVGO",
-      "title": "Plot Twist: Nvidia\u2019s Vera Rubin Gets 2-6.5x GB300\u2019s Tokens per Dollar. Amazon\u2019s Trainium Edge Was Against the Old Chip",
-      "publisher": "TIKR",
-      "published": "2026-11-27T23:23:55Z",
-      "link": "https://www.tikr.com/blog/plot-twist-nvidias-vera-rubin-gets-2-6-5x-gb300s-tokens-per-dollar-amazons-trainium-edge-was-against-the-old-chip?ref=yahoofinance&tlnk=yf-261127-2mxwqf36"
-    },
-    {
-      "ticker": "AVGO",
-      "title": "Jensen Huang Is Back. Nvidia\u2019s (NVDA) Bull Case Remains",
-      "publisher": "TipRanks",
-      "published": "2026-11-27T21:06:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-back-nvidia-nvda-210600721.html"
-    },
-    {
-      "ticker": "AVGO",
-      "title": "What Broadcom Stock's Google Chip Order Cut Means For Shareholders",
-      "publisher": "Simply Wall St.",
-      "published": "2026-11-27T20:10:47Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stocks-google-chip-order-201047235.html"
-    },
-    {
-      "ticker": "V",
-      "title": "US Fintech Weekly: Payment Networks Rally Into Black Friday As Wedbush Backs Brokerages",
-      "publisher": "Stocktwits",
-      "published": "2026-11-28T00:01:26Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/us-fintech-weekly-payment-networks-rally-into-black-friday-as-wedbush-backs-brokerages/cNRRKmjR9Vj"
-    },
-    {
-      "ticker": "V",
-      "title": "Billionaire Andreas Halvorsen\u2019s Viking Opened an $818 Million Mastercard Stake While Cutting Its Visa Shares 32.6%",
+      "title": "Michael Burry Just Warned That the Market\u2019s \u2018Generals\u2019 Fall Last and Counts Costco Among Them. A 68-Year-Old Widow With 1,000 Shares Gets $30,000 on Friday, and Costco Fell 49% After the 2007 Market Peak",
       "publisher": "24/7 Wall St.",
-      "published": "2026-11-27T21:59:30Z",
-      "link": "https://247wallst.com/investing/2026/11/27/billionaire-andreas-halvorsens-viking-opened-an-818-million-mastercard-stake-while-cutting-its-visa-shares-32-6/"
+      "published": "2026-12-01T02:47:00Z",
+      "link": "https://247wallst.com/investing/2026/11/30/michael-burry-just-warned-that-the-markets-generals-fall-last-and-counts-costco-among-them-a-68-year-old-widow-with-1000-shares-gets-30000-on-friday-and-costco-fell-49-after-the-2007-market/"
+    },
+    {
+      "ticker": "COST",
+      "title": "Why Elliott Prefers Bonds To Expensive Consumer Defensive Stocks",
+      "publisher": " TheStreet",
+      "published": "2026-11-30T22:37:12Z",
+      "link": "https://cdn.jwplayer.com/previews/UCo8loSr"
+    },
+    {
+      "ticker": "COST",
+      "title": "Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions",
+      "publisher": "Stocktwits",
+      "published": "2026-11-30T21:00:25Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-plans-to-bet-against-panw-and-crwd-while-revealing-10-short-positions/cNR4AKTR98O"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Analysis-US investors seek protection from market falls as tech risks multiply\u200b",
+      "publisher": "Reuters",
+      "published": "2026-12-01T10:03:42Z",
+      "link": "https://finance.yahoo.com/markets/options/articles/analysis-us-investors-seek-protection-100342777.html"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Broadcom And 2 Other Top Growth Stocks",
+      "publisher": "Simply Wall St.",
+      "published": "2026-12-01T09:08:55Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-2-other-top-growth-090855128.html"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Does Broadcom's Debt Load Pose a Risk to the Stock's Outlook for FY27? (Revised)",
+      "publisher": "Zacks",
+      "published": "2026-12-01T08:53:00Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/does-broadcoms-debt-load-pose-085300569.html"
     },
     {
       "ticker": "V",
-      "title": "Every Holiday Swipe Pays a Toll\u2014And These 2 Buffett Stocks Own It",
-      "publisher": "Investing.com",
-      "published": "2026-11-27T20:39:08Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/every-holiday-swipe-pays-toll-203908999.html"
-    },
-    {
-      "ticker": "LLY",
-      "title": "Novo Nordisk Stock And Other GLP 1 Leaders Worth Watching Now",
+      "title": "What Does Visa (V) 90% Jump In AI Cyberattacks Mean For Merchants?",
       "publisher": "Simply Wall St.",
-      "published": "2026-11-28T02:09:16Z",
-      "link": "https://finance.yahoo.com/healthcare/articles/novo-nordisk-stock-other-glp-020916247.html"
+      "published": "2026-12-01T02:08:41Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/does-visa-v-90-jump-020841702.html"
+    },
+    {
+      "ticker": "V",
+      "title": "Visa Inc. (V) is Officially the #8 Stock Among Hedge Funds",
+      "publisher": "Insider Monkey",
+      "published": "2026-11-30T22:43:08Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-inc-v-officially-8-224308773.html"
+    },
+    {
+      "ticker": "V",
+      "title": "A 6-Cent Move in a Stablecoin Linked to the Trump Family Is a Warning for Crypto",
+      "publisher": "Barrons.com",
+      "published": "2026-11-30T18:47:00Z",
+      "link": "https://www.barrons.com/articles/trump-crypto-world-liberty-financial-wlfi-stablecoin-d2943f14?siteid=yhoof2&yptr=yahoo"
     },
     {
       "ticker": "LLY",
-      "title": "Biotech Dealmaker: Sanofi\u2019s $41B Insmed Buyout Anchors Holiday Week As Lilly Continues Buying Spree",
-      "publisher": "Stocktwits",
-      "published": "2026-11-28T00:10:23Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/stocktwits-biotech-dealmaker-sanofi-s-41-b-insmed-buyout-anchors-holiday-week-as-lilly-continues-buying-spree/cNRRKt6R9Vk"
+      "title": "Eli Lilly and Company (LLY) is Officially the #17 Stock Among Hedge Funds",
+      "publisher": "Insider Monkey",
+      "published": "2026-11-30T22:47:57Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-company-lly-officially-224757883.html"
     },
     {
       "ticker": "LLY",
-      "title": "What Is The Biggest Threat To Eli Lilly Stock?",
-      "publisher": "Trefis",
-      "published": "2026-11-27T19:26:03Z",
-      "link": "https://www.trefis.com/stock/lly/articles/629360/what-is-the-biggest-threat-to-eli-lilly-stock/2026-11-27"
+      "title": "5 Stocks That Will Make You Rich in 10 Years",
+      "publisher": "Insider Monkey",
+      "published": "2026-11-30T20:34:21Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-10-years-203421454.html"
+    },
+    {
+      "ticker": "LLY",
+      "title": "Eli Lilly pipeline offers $50B growth opportunity beyond obesity, says UBS",
+      "publisher": "Proactive",
+      "published": "2026-11-30T20:11:00Z",
+      "link": "https://www.proactiveinvestors.com/companies/news/1102682/eli-lilly-pipeline-offers-50b-growth-opportunity-beyond-obesity-says-ubs-1102682.html"
+    },
+    {
+      "ticker": "XLP",
+      "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
+      "publisher": "MT Newswires",
+      "published": "2026-11-30T20:46:14Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-204614262.html"
+    },
+    {
+      "ticker": "XLP",
+      "title": "Sector Update: Consumer Stocks Mixed in Afternoon Trading",
+      "publisher": "MT Newswires",
+      "published": "2026-11-30T18:45:42Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-184542536.html"
+    },
+    {
+      "ticker": "XLP",
+      "title": "Is AI Frenzy Pushing Investors Toward Consumer Staples? See Via ETF Lens",
+      "publisher": "Zacks",
+      "published": "2026-11-30T13:46:00Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ai-frenzy-pushing-investors-toward-134600140.html"
     }
-  ],
-  "intraday_mark": true
+  ]
 }
