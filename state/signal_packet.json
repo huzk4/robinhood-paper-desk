@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "mode": "advisory",
-  "nav": 99939.85,
+  "nav": 99812.75,
   "cash": 90001.24,
-  "drawdown_from_peak": 0.0024,
+  "drawdown_from_peak": 0.0037,
   "halted": false,
   "macro": {
     "score": 1,
@@ -436,5 +436,6 @@
       "published": "2026-12-01T21:18:01Z",
       "link": "https://www.fool.com/investing/2026/12/01/if-you-d-invested-usd5-000-in-schd-10-years-ago-here-s-what-you-d-have-in-passive-income/"
     }
-  ]
+  ],
+  "intraday_mark": true
 }
