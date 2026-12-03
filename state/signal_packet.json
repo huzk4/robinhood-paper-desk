@@ -1,9 +1,9 @@
 {
   "date": "2026-12-03",
   "mode": "advisory",
-  "nav": 99812.75,
+  "nav": 99804.93,
   "cash": 90001.24,
-  "drawdown_from_peak": 0.0037,
+  "drawdown_from_peak": 0.0038,
   "halted": false,
   "macro": {
     "score": 1,
@@ -31,27 +31,21 @@
   "proposed_orders": [
     {
       "side": "buy",
-      "ticker": "XLV",
-      "shares": 43.4167,
-      "reason": "RE-ENTRY (new cycle) (score +2)"
-    },
-    {
-      "side": "buy",
-      "ticker": "XLI",
-      "shares": 46.7801,
-      "reason": "RE-ENTRY (new cycle) (score +2)"
+      "ticker": "IWM",
+      "shares": 28.8568,
+      "reason": "RE-ENTRY (new cycle) (score +3)"
     },
     {
       "side": "buy",
       "ticker": "XLP",
-      "shares": 87.2313,
+      "shares": 87.0898,
       "reason": "RE-ENTRY (new cycle) (score +3)"
     }
   ],
   "scores": {
     "AAPL": {
-      "total": 2,
-      "trend": 2,
+      "total": 1,
+      "trend": 1,
       "momentum": -1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
@@ -99,9 +93,9 @@
       "rationale": "Healthy trend but no fresh entry trigger."
     },
     "AVGO": {
-      "total": 0,
+      "total": 1,
       "trend": -1,
-      "momentum": 0,
+      "momentum": 1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
@@ -127,16 +121,16 @@
       "rationale": "Negative structure and momentum, no signs of turning."
     },
     "XOM": {
-      "total": 2,
-      "trend": 1,
-      "momentum": 0,
+      "total": 0,
+      "trend": 0,
+      "momentum": -1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "LLY": {
-      "total": 3,
+      "total": 2,
       "trend": 2,
-      "momentum": 0,
+      "momentum": -1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
@@ -162,60 +156,60 @@
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "QQQ": {
-      "total": 1,
+      "total": 2,
       "trend": 0,
-      "momentum": 0,
+      "momentum": 1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "IWM": {
-      "total": 1,
-      "trend": 0,
-      "momentum": 0,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "total": 3,
+      "trend": 1,
+      "momentum": 1,
+      "action": "RE-ENTRY (new cycle)",
+      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
     },
     "RSP": {
-      "total": 4,
+      "total": 5,
       "trend": 2,
-      "momentum": 1,
+      "momentum": 2,
       "action": "WAIT (do not chase)",
       "rationale": "Healthy trend but no fresh entry trigger."
     },
     "XLK": {
-      "total": 0,
-      "trend": -1,
+      "total": 1,
+      "trend": 0,
       "momentum": 0,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLE": {
-      "total": 2,
-      "trend": 1,
+      "total": 1,
+      "trend": 0,
       "momentum": 0,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLF": {
-      "total": 2,
-      "trend": 2,
+      "total": 1,
+      "trend": 1,
       "momentum": -1,
       "action": "HOLD / OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLV": {
-      "total": 2,
-      "trend": 2,
+      "total": 1,
+      "trend": 1,
       "momentum": -1,
-      "action": "RE-ENTRY (new cycle)",
-      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
+      "action": "OBSERVE",
+      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLI": {
-      "total": 2,
-      "trend": -1,
+      "total": 3,
+      "trend": 0,
       "momentum": 2,
-      "action": "RE-ENTRY (new cycle)",
-      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
+      "action": "OBSERVE",
+      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLP": {
       "total": 3,
@@ -260,9 +254,9 @@
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "GLD": {
-      "total": -3,
+      "total": -1,
       "trend": -2,
-      "momentum": -2,
+      "momentum": 0,
       "action": "STAY OUT / AVOID",
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     }
@@ -270,87 +264,38 @@
   "headlines": [
     {
       "ticker": "V",
-      "title": "Why Is Mastercard (MA) Being Forced To Reveal UK Card Profit Details?",
-      "publisher": "Simply Wall St.",
-      "published": "2026-12-02T14:12:43Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-mastercard-ma-being-forced-141243065.html"
+      "title": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
+      "publisher": "Zacks",
+      "published": "2026-12-03T17:11:00Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html"
     },
     {
       "ticker": "V",
-      "title": "Mastercard Boosts Shareholder Returns With Dividend Hike, $16B Buyback",
+      "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
       "publisher": "Zacks",
-      "published": "2026-12-02T12:12:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-boosts-shareholder-returns-dividend-121200524.html"
+      "published": "2026-12-03T13:31:00Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html"
     },
     {
       "ticker": "V",
-      "title": "Visa Ramps Up Fraud Defense: Time for You to Go on the Offensive?",
+      "title": "5 Big Funds Bought Starbucks Last Quarter, While 6 Sold. Who\u2019s Right?",
+      "publisher": "TIKR",
+      "published": "2026-12-03T13:27:33Z",
+      "link": "https://www.tikr.com/blog/starbucks-stock-funds-bought-sold-13f-whos-right?ref=yahoofinance&tlnk=yf-261203-hcjrq8j8"
+    },
+    {
+      "ticker": "RSP",
+      "title": "ETFs to Consider for Broader U.S. Market Exposure in 2027",
       "publisher": "Zacks",
-      "published": "2026-12-02T11:39:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-ramps-fraud-defense-time-113900556.html"
+      "published": "2026-12-03T15:45:00Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-consider-broader-u-market-154500430.html"
     },
     {
-      "ticker": "XLY",
-      "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
-      "publisher": "MT Newswires",
-      "published": "2026-12-01T20:56:58Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-205658962.html"
-    },
-    {
-      "ticker": "XLY",
-      "title": "Sector Update: Consumer Stocks Mixed Tuesday Afternoon",
-      "publisher": "MT Newswires",
-      "published": "2026-12-01T18:29:03Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-tuesday-182903697.html"
-    },
-    {
-      "ticker": "XLY",
-      "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
-      "publisher": "MT Newswires",
-      "published": "2026-11-30T20:46:14Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-204614262.html"
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Amazon AWS CEO Matt Garman says the AI crunch is getting worse: 'Far more demand' than supply",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T16:52:15Z",
-      "link": "https://finance.yahoo.com/technology/article/amazon-aws-ceo-matt-garman-says-the-ai-crunch-is-getting-worse-far-more-demand-than-supply-165215380.html"
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Why Amazon could be a bigger threat to Nvidia than AMD or Google",
-      "publisher": "Yahoo Finance Video",
-      "published": "2026-12-02T16:30:00Z",
-      "link": "https://finance.yahoo.com/video/why-amazon-could-bigger-threat-163000924.html"
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T16:06:27Z",
-      "link": "https://finance.yahoo.com/technology/article/amazon-nvidia-and-openai-cant-stay-out-of-each-others-business-chart-160627907.html"
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T15:53:38Z",
-      "link": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html"
-    },
-    {
-      "ticker": "TSLA",
-      "title": "My first Tesla Cybercab ride was nearly flawless \u2014 even when an accident blocked the road",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-02T12:36:40Z",
-      "link": "https://finance.yahoo.com/markets/stocks/article/my-first-tesla-cybercab-ride-was-nearly-flawless--even-when-an-accident-blocked-the-road-131308828.html"
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Should Tesla Stock Holders Sell Over One Worrying Number?",
-      "publisher": "Trefis",
-      "published": "2026-12-02T16:37:16Z",
-      "link": "https://www.trefis.com/stock/tsla/articles/630553/should-tesla-stock-holders-sell-over-one-worrying-number/2026-12-02"
+      "ticker": "RSP",
+      "title": "RSP Has Nearly Doubled VOO's 2026 Gain. Should You Switch?",
+      "publisher": "Motley Fool",
+      "published": "2026-12-02T23:43:02Z",
+      "link": "https://www.fool.com/investing/2026/12/02/rsp-has-nearly-doubled-voo-s-2026-gain-should-you-switch/"
     },
     {
       "ticker": "RSP",
@@ -360,18 +305,67 @@
       "link": "https://247wallst.com/investing/2026/12/01/its-official-the-sp-500-just-had-its-worst-november-since-2008/"
     },
     {
-      "ticker": "RSP",
-      "title": "This Overlooked ETF Is Outperforming the Market in 2026. Here's Why I'm Doubling Down.",
-      "publisher": "Motley Fool",
-      "published": "2026-12-01T20:20:02Z",
-      "link": "https://www.fool.com/investing/2026/12/01/overlooked-etf-outperforming-market-2026-why-im-doubling-down/"
+      "ticker": "XLY",
+      "title": "Sector Update: Consumer Stocks Softer Late Afternoon",
+      "publisher": "MT Newswires",
+      "published": "2026-12-03T20:48:49Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-softer-afternoon-204849624.html"
     },
     {
-      "ticker": "RSP",
-      "title": "Fundstrat\u2019s Tom Lee Says 2027 Could Bring a 20% Gain for the S&P 500",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-12-01T18:17:06Z",
-      "link": "https://247wallst.com/investing/2026/12/01/fundstrats-tom-lee-says-2027-could-bring-a-20-gain-for-the-sp-500/"
+      "ticker": "XLY",
+      "title": "Sector Update: Consumer Stocks Decline Thursday Afternoon",
+      "publisher": "MT Newswires",
+      "published": "2026-12-03T18:28:03Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-thursday-182803589.html"
+    },
+    {
+      "ticker": "XLY",
+      "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
+      "publisher": "MT Newswires",
+      "published": "2026-12-02T20:54:25Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205425254.html"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+      "publisher": "Yahoo Finance Video",
+      "published": "2026-12-03T20:11:23Z",
+      "link": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+      "publisher": "Yahoo Finance Video",
+      "published": "2026-12-03T16:33:17Z",
+      "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
+    },
+    {
+      "ticker": "AMZN",
+      "title": "Why AWS, not Prime packages, could power Amazon stock in 2027",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T15:58:04Z",
+      "link": "https://finance.yahoo.com/technology/article/why-aws-not-prime-packages-could-power-amazon-stock-in-2027-155804357.html"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla and SpaceX could merge by Christmas: Report",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T16:38:13Z",
+      "link": "https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+      "publisher": "Yahoo Finance Video",
+      "published": "2026-12-03T16:33:17Z",
+      "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Subaru, BMW top Consumer Reports' auto brands again; Tesla notches best-ever finish",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T15:00:00Z",
+      "link": "https://finance.yahoo.com/markets/stocks/article/subaru-bmw-top-consumer-reports-auto-brands-again-tesla-notches-best-ever-finish-150000734.html"
     },
     {
       "ticker": "XLU",
@@ -395,47 +389,46 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/state-street-utilities-spdr-xlu-110516162.html"
     },
     {
-      "ticker": "LLY",
-      "title": "T. Rowe Price Runs a Dividend Growth ETF, and It\u2019s Going Head to Head With VIG",
+      "ticker": "HD",
+      "title": "What Could Go Wrong At Home Depot From Here?",
+      "publisher": "Trefis",
+      "published": "2026-12-03T19:20:48Z",
+      "link": "https://www.trefis.com/stock/hd/articles/630921/what-could-go-wrong-at-home-depot-from-here/2026-12-03"
+    },
+    {
+      "ticker": "HD",
+      "title": "A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here\u2019s How to Build It",
       "publisher": "24/7 Wall St.",
-      "published": "2026-12-02T16:28:03Z",
-      "link": "https://247wallst.com/investing/etf/2026/12/02/t-rowe-price-runs-a-dividend-growth-etf-and-its-going-head-to-head-with-vig/"
+      "published": "2026-12-03T19:20:21Z",
+      "link": "https://247wallst.com/personal-finance/2026/12/03/a-4000-monthly-dividend-paycheck-that-grows-6-a-year-becomes-7160-after-10-years-heres-how-to-build-it/"
     },
     {
-      "ticker": "LLY",
-      "title": "Management Raised the Bar For Eli Lilly Stock; Does The Chart Agree?",
-      "publisher": "Trefis",
-      "published": "2026-12-02T15:48:28Z",
-      "link": "https://www.trefis.com/stock/lly/articles/630515/management-raised-the-bar-for-eli-lilly-stock-does-the-chart-agree-2/2026-12-02"
-    },
-    {
-      "ticker": "LLY",
-      "title": "Bristol Myers Squibb vs. Eli Lilly: Which Pharma Stock Is a Better Buy for 2027?",
+      "ticker": "HD",
+      "title": "Here's What $1,000 a Month From SCHD Costs Now",
       "publisher": "Motley Fool",
-      "published": "2026-12-02T15:37:01Z",
-      "link": "https://www.fool.com/coverage/better-buy/2026/12/02/bristol-myers-squibb-vs-eli-lilly-which-pharma-stock-is-a-better-buy-for-2027/"
+      "published": "2026-12-03T18:16:49Z",
+      "link": "https://www.fool.com/investing/2026/12/03/what-usd1000-month-from-schd-etf-costs-now/"
     },
     {
-      "ticker": "HD",
-      "title": "Should You Be Worried About Home Depot Stock?",
-      "publisher": "Trefis",
-      "published": "2026-12-02T15:52:40Z",
-      "link": "https://www.trefis.com/stock/hd/articles/630519/should-you-be-worried-about-home-depot-stock/2026-12-02"
+      "ticker": "COST",
+      "title": "Costco is cashing in on Americans' fear of an AI-fueled power-grid catastrophe",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-03T15:48:53Z",
+      "link": "https://finance.yahoo.com/markets/stocks/article/costco-is-cashing-in-on-americans-fear-of-an-ai-fueled-power-grid-catastrophe-154853822.html"
     },
     {
-      "ticker": "HD",
-      "title": "Can Home Depot's Supply-Chain Investments Improve Efficiency?",
-      "publisher": "Zacks",
-      "published": "2026-12-02T14:24:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/home-depots-supply-chain-investments-142400883.html"
+      "ticker": "COST",
+      "title": "Costco sales growth accelerates as Bank of America raises earnings forecasts",
+      "publisher": "Proactive",
+      "published": "2026-12-03T19:59:00Z",
+      "link": "https://www.proactiveinvestors.com/companies/news/1102940/costco-sales-growth-accelerates-as-bank-of-america-raises-earnings-forecasts-1102940.html"
     },
     {
-      "ticker": "HD",
-      "title": "If You'd Invested $5,000 in SCHD 10 Years Ago, Here's What You'd Have in Passive Income",
-      "publisher": "Motley Fool",
-      "published": "2026-12-01T21:18:01Z",
-      "link": "https://www.fool.com/investing/2026/12/01/if-you-d-invested-usd5-000-in-schd-10-years-ago-here-s-what-you-d-have-in-passive-income/"
+      "ticker": "COST",
+      "title": "A new crypto winter: bitcoin plunges on AI encryption fears",
+      "publisher": "Yahoo Finance Video",
+      "published": "2026-12-03T17:17:31Z",
+      "link": "https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html"
     }
-  ],
-  "intraday_mark": true
+  ]
 }
