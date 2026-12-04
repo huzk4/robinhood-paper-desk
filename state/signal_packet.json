@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "mode": "advisory",
-  "nav": 99805.79,
+  "nav": 99711.42,
   "cash": 90001.24,
-  "drawdown_from_peak": 0.0038,
+  "drawdown_from_peak": 0.0047,
   "halted": false,
   "macro": {
     "score": 1,
@@ -430,5 +430,6 @@
       "published": "2026-12-04T05:05:58Z",
       "link": "https://www.tikr.com/blog/doordash-is-buying-instacarts-37-billion-of-orders-ubers-grocery-business-runs-at-about-15-billion?ref=yahoofinance&tlnk=yf-261204-cr366mmq"
     }
-  ]
+  ],
+  "intraday_mark": true
 }
