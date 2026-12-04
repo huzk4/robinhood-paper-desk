@@ -1,6 +1,6 @@
 # Scorecard — 2026-12-03
 
-NAV **$99,804.93** · cash $90,001.24 · drawdown 0.4% · macro +1 (Transitional)
+NAV **$99,805.79** · cash $90,001.24 · drawdown 0.4% · macro +1 (Transitional)
 
 | Ticker | Trend | Mom | Macro | Total | Action |
 |---|---:|---:|---:|---:|---|
@@ -18,12 +18,12 @@ NAV **$99,804.93** · cash $90,001.24 · drawdown 0.4% · macro +1 (Transitional
 | LLY | +2 | -1 | +1 | **+2** | OBSERVE |
 | SPY | +1 | +0 | +1 | **+2** | OBSERVE |
 | QQQ | +0 | +1 | +1 | **+2** | OBSERVE |
+| XLE | +1 | +0 | +1 | **+2** | OBSERVE |
 | AAPL | +1 | -1 | +1 | **+1** | OBSERVE |
 | GOOGL | -1 | +1 | +1 | **+1** | OBSERVE |
 | META | -1 | +1 | +1 | **+1** | OBSERVE |
 | AVGO | -1 | +1 | +1 | **+1** | OBSERVE |
 | XLK | +0 | +0 | +1 | **+1** | OBSERVE |
-| XLE | +0 | +0 | +1 | **+1** | OBSERVE |
 | XLF | +1 | -1 | +1 | **+1** | HOLD / OBSERVE |
 | XLV | +1 | -1 | +1 | **+1** | OBSERVE |
 | XOM | +0 | -1 | +1 | **+0** | OBSERVE |
@@ -38,5 +38,5 @@ NAV **$99,804.93** · cash $90,001.24 · drawdown 0.4% · macro +1 (Transitional
 
 ## Proposed orders (advisory)
 
-- BUY 28.8568 IWM — RE-ENTRY (new cycle) (score +3)
-- BUY 87.0898 XLP — RE-ENTRY (new cycle) (score +3)
+- BUY 28.855 IWM — RE-ENTRY (new cycle) (score +3)
+- BUY 87.0716 XLP — RE-ENTRY (new cycle) (score +3)

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "mode": "advisory",
-  "nav": 99804.93,
+  "nav": 99805.79,
   "cash": 90001.24,
   "drawdown_from_peak": 0.0038,
   "halted": false,
@@ -32,13 +32,13 @@
     {
       "side": "buy",
       "ticker": "IWM",
-      "shares": 28.8568,
+      "shares": 28.855,
       "reason": "RE-ENTRY (new cycle) (score +3)"
     },
     {
       "side": "buy",
       "ticker": "XLP",
-      "shares": 87.0898,
+      "shares": 87.0716,
       "reason": "RE-ENTRY (new cycle) (score +3)"
     }
   ],
@@ -184,8 +184,8 @@
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLE": {
-      "total": 1,
-      "trend": 0,
+      "total": 2,
+      "trend": 1,
       "momentum": 0,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
@@ -264,24 +264,31 @@
   "headlines": [
     {
       "ticker": "V",
-      "title": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
-      "publisher": "Zacks",
-      "published": "2026-12-03T17:11:00Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/visa-turn-ai-powered-fraud-171100433.html"
+      "title": "Terry Smith Is Fleeing Big Tech\u2014and Betting on These 5 Stocks",
+      "publisher": "Insider Monkey",
+      "published": "2026-12-03T23:10:40Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/terry-smith-fleeing-big-tech-231040585.html"
     },
     {
       "ticker": "V",
-      "title": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
-      "publisher": "Zacks",
-      "published": "2026-12-03T13:31:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-soars-39-5-6-133100488.html"
+      "title": "Visa's New Dividend Gives 2008 IPO Investors a 28% Yield on Their Original Investment",
+      "publisher": "Motley Fool",
+      "published": "2026-12-03T21:40:02Z",
+      "link": "https://www.fool.com/investing/2026/12/03/visa-s-new-dividend-gives-2008-ipo-investors-a-28-yield-on-their-original-investment/"
     },
     {
       "ticker": "V",
-      "title": "5 Big Funds Bought Starbucks Last Quarter, While 6 Sold. Who\u2019s Right?",
-      "publisher": "TIKR",
-      "published": "2026-12-03T13:27:33Z",
-      "link": "https://www.tikr.com/blog/starbucks-stock-funds-bought-sold-13f-whos-right?ref=yahoofinance&tlnk=yf-261203-hcjrq8j8"
+      "title": "5 Best Dow Jones Stocks To Buy Right Now",
+      "publisher": "Insider Monkey",
+      "published": "2026-12-03T21:26:11Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html"
+    },
+    {
+      "ticker": "RSP",
+      "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
+      "publisher": "Motley Fool",
+      "published": "2026-12-03T22:23:39Z",
+      "link": "https://www.fool.com/investing/2026/12/03/the-average-s-and-p-500-stock-is-up-6-this-quarter-the-index-is-down-these-are-the-best-and-worst-performers/"
     },
     {
       "ticker": "RSP",
@@ -296,13 +303,6 @@
       "publisher": "Motley Fool",
       "published": "2026-12-02T23:43:02Z",
       "link": "https://www.fool.com/investing/2026/12/02/rsp-has-nearly-doubled-voo-s-2026-gain-should-you-switch/"
-    },
-    {
-      "ticker": "RSP",
-      "title": "It\u2019s Official: The S&P 500 Just Had Its Worst November Since 2008",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-12-01T21:42:04Z",
-      "link": "https://247wallst.com/investing/2026/12/01/its-official-the-sp-500-just-had-its-worst-november-since-2008/"
     },
     {
       "ticker": "XLY",
@@ -334,38 +334,38 @@
     },
     {
       "ticker": "AMZN",
-      "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
-      "publisher": "Yahoo Finance Video",
-      "published": "2026-12-03T16:33:17Z",
-      "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
+      "title": "'Code red': Coinbase CEO sounds the alarm as bitcoin's collapse deepens",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-04T10:08:24Z",
+      "link": "https://finance.yahoo.com/markets/crypto/article/code-red-coinbase-ceo-sounds-the-alarm-as-bitcoins-collapse-deepens-100824267.html"
     },
     {
       "ticker": "AMZN",
-      "title": "Why AWS, not Prime packages, could power Amazon stock in 2027",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T15:58:04Z",
-      "link": "https://finance.yahoo.com/technology/article/why-aws-not-prime-packages-could-power-amazon-stock-in-2027-155804357.html"
+      "title": "Amazon Reportedly Eyes Samsung And SKHY For Trainium4 \u2014 Analyst Sees TSMC Moment In Memory\u2019s Next Downturn",
+      "publisher": "Stocktwits",
+      "published": "2026-12-04T07:31:42Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/amazon-reportedly-eyes-samsung-and-skhy-for-trainium4-analyst-sees-tsmc-moment-in-memory-s-next-downturn/cN548nFR9rS"
     },
     {
       "ticker": "TSLA",
-      "title": "Tesla and SpaceX could merge by Christmas: Report",
+      "title": "Tesla leaves shareholders in the dark on potential SpaceX merger",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-03T16:38:13Z",
-      "link": "https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html"
+      "published": "2026-12-03T22:58:48Z",
+      "link": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html"
     },
     {
       "ticker": "TSLA",
-      "title": "Jensen faces the Senate as an AI encryption scare rocks bitcoin",
+      "title": "Elon Musk: Personal \u2018C-3PO or R2-D2\u2019 Optimus robots are coming in a year",
       "publisher": "Yahoo Finance Video",
-      "published": "2026-12-03T16:33:17Z",
-      "link": "https://finance.yahoo.com/video/jensen-faces-the-senate-as-an-ai-encryption-scare-rocks-bitcoin-163317883.html"
+      "published": "2026-12-03T23:02:21Z",
+      "link": "https://finance.yahoo.com/video/elon-musk-personal-c-3po-or-r2-d2-optimus-robots-are-coming-in-a-year-230221865.html"
     },
     {
       "ticker": "TSLA",
-      "title": "Subaru, BMW top Consumer Reports' auto brands again; Tesla notches best-ever finish",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T15:00:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/article/subaru-bmw-top-consumer-reports-auto-brands-again-tesla-notches-best-ever-finish-150000734.html"
+      "title": "Elon Musk: Tesla FSD will soon let you \u2018fall asleep and wake up\u2019 at your destination",
+      "publisher": "Yahoo Finance Video",
+      "published": "2026-12-03T22:11:17Z",
+      "link": "https://finance.yahoo.com/video/elon-musk-tesla-fsd-will-soon-let-you-fall-asleep-and-wake-up-at-your-destination-221334623.html"
     },
     {
       "ticker": "XLU",
@@ -390,6 +390,13 @@
     },
     {
       "ticker": "HD",
+      "title": "Home Depot (HD) As Conference Focus Tests Whether Its Pro Story Justifies The Valuation",
+      "publisher": "Simply Wall St.",
+      "published": "2026-12-03T22:10:35Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-conference-focus-221035789.html"
+    },
+    {
+      "ticker": "HD",
       "title": "What Could Go Wrong At Home Depot From Here?",
       "publisher": "Trefis",
       "published": "2026-12-03T19:20:48Z",
@@ -403,32 +410,25 @@
       "link": "https://247wallst.com/personal-finance/2026/12/03/a-4000-monthly-dividend-paycheck-that-grows-6-a-year-becomes-7160-after-10-years-heres-how-to-build-it/"
     },
     {
-      "ticker": "HD",
-      "title": "Here's What $1,000 a Month From SCHD Costs Now",
-      "publisher": "Motley Fool",
-      "published": "2026-12-03T18:16:49Z",
-      "link": "https://www.fool.com/investing/2026/12/03/what-usd1000-month-from-schd-etf-costs-now/"
+      "ticker": "COST",
+      "title": "Target Stock Leads A Tariff Refund Story Retail Investors May Want To Track",
+      "publisher": "Simply Wall St.",
+      "published": "2026-12-04T07:13:14Z",
+      "link": "https://finance.yahoo.com/economy/policy/articles/target-stock-leads-tariff-refund-071314939.html"
     },
     {
       "ticker": "COST",
-      "title": "Costco is cashing in on Americans' fear of an AI-fueled power-grid catastrophe",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-03T15:48:53Z",
-      "link": "https://finance.yahoo.com/markets/stocks/article/costco-is-cashing-in-on-americans-fear-of-an-ai-fueled-power-grid-catastrophe-154853822.html"
+      "title": "The Zacks Analyst Blog Highlights Costco, Walmart and BJ's Wholesale Club",
+      "publisher": "Zacks",
+      "published": "2026-12-04T06:51:00Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-costco-065100647.html"
     },
     {
       "ticker": "COST",
-      "title": "Costco sales growth accelerates as Bank of America raises earnings forecasts",
-      "publisher": "Proactive",
-      "published": "2026-12-03T19:59:00Z",
-      "link": "https://www.proactiveinvestors.com/companies/news/1102940/costco-sales-growth-accelerates-as-bank-of-america-raises-earnings-forecasts-1102940.html"
-    },
-    {
-      "ticker": "COST",
-      "title": "A new crypto winter: bitcoin plunges on AI encryption fears",
-      "publisher": "Yahoo Finance Video",
-      "published": "2026-12-03T17:17:31Z",
-      "link": "https://finance.yahoo.com/video/a-new-crypto-winter-bitcoin-plunges-on-ai-encryption-fears-171731597.html"
+      "title": "DoorDash Is Buying Instacart\u2019s $37 Billion of Orders. Uber\u2019s Grocery Business Runs at About $15 Billion",
+      "publisher": "TIKR",
+      "published": "2026-12-04T05:05:58Z",
+      "link": "https://www.tikr.com/blog/doordash-is-buying-instacarts-37-billion-of-orders-ubers-grocery-business-runs-at-about-15-billion?ref=yahoofinance&tlnk=yf-261204-cr366mmq"
     }
   ]
 }

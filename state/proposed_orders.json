@@ -2,13 +2,13 @@
   {
     "side": "buy",
     "ticker": "IWM",
-    "shares": 28.8568,
+    "shares": 28.855,
     "reason": "RE-ENTRY (new cycle) (score +3)"
   },
   {
     "side": "buy",
     "ticker": "XLP",
-    "shares": 87.0898,
+    "shares": 87.0716,
     "reason": "RE-ENTRY (new cycle) (score +3)"
   }
 ]
