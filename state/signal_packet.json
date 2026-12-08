@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "mode": "advisory",
-  "nav": 99711.42,
+  "nav": 99708.43,
   "cash": 90001.24,
   "drawdown_from_peak": 0.0047,
   "halted": false,
@@ -430,5 +430,6 @@
       "published": "2026-12-04T21:44:24Z",
       "link": "https://finance.yahoo.com/video/gary-vaynerchuck-latest-investment-214424468.html"
     }
-  ]
+  ],
+  "intraday_mark": true
 }
