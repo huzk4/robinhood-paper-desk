@@ -2,13 +2,7 @@
   {
     "side": "buy",
     "ticker": "XLV",
-    "shares": 43.0381,
-    "reason": "RE-ENTRY (new cycle) (score +3)"
-  },
-  {
-    "side": "buy",
-    "ticker": "XLP",
-    "shares": 86.281,
+    "shares": 43.1328,
     "reason": "RE-ENTRY (new cycle) (score +3)"
   }
 ]
