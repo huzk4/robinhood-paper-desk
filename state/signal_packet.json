@@ -30,17 +30,23 @@
   "fills_today": [],
   "proposed_orders": [
     {
+      "side": "sell",
+      "ticker": "XLF",
+      "shares": 85.7412,
+      "reason": "EXIT (score -1)"
+    },
+    {
       "side": "buy",
-      "ticker": "LQD",
-      "shares": 76.9809,
+      "ticker": "TLT",
+      "shares": 97.5796,
       "reason": "RE-ENTRY (new cycle) (score +2)"
     }
   ],
   "scores": {
     "AAPL": {
-      "total": 1,
-      "trend": 2,
-      "momentum": -1,
+      "total": -1,
+      "trend": 1,
+      "momentum": -2,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
@@ -49,19 +55,19 @@
       "trend": -1,
       "momentum": -2,
       "action": "STAY OUT / AVOID",
-      "rationale": "Negative structure and momentum, no signs of turning."
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "NVDA": {
       "total": -4,
       "trend": -2,
       "momentum": -2,
-      "action": "TACTICAL REBOUND (counter-trend)",
-      "rationale": "Rebound signals within a death-cross: tactical trade, NOT a new cycle."
+      "action": "STAY OUT / AVOID",
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "AMZN": {
-      "total": 1,
-      "trend": 2,
-      "momentum": -1,
+      "total": -1,
+      "trend": 1,
+      "momentum": -2,
       "action": "HOLD / OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
@@ -80,9 +86,9 @@
       "rationale": "Healthy trend but no fresh entry trigger."
     },
     "TSLA": {
-      "total": -2,
+      "total": -3,
       "trend": -1,
-      "momentum": -1,
+      "momentum": -2,
       "action": "STAY OUT / AVOID",
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
@@ -91,14 +97,14 @@
       "trend": -2,
       "momentum": -1,
       "action": "STAY OUT / AVOID",
-      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
+      "rationale": "Negative structure and momentum, no signs of turning."
     },
     "JPM": {
       "total": -3,
       "trend": -1,
       "momentum": -2,
       "action": "STAY OUT / AVOID",
-      "rationale": "Negative structure and momentum, no signs of turning."
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "V": {
       "total": 4,
@@ -108,67 +114,67 @@
       "rationale": "Healthy trend but no fresh entry trigger."
     },
     "UNH": {
-      "total": -1,
+      "total": -2,
       "trend": -1,
-      "momentum": 0,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "momentum": -1,
+      "action": "STAY OUT / AVOID",
+      "rationale": "Negative structure and momentum, no signs of turning."
     },
     "XOM": {
-      "total": 0,
+      "total": -1,
       "trend": 0,
-      "momentum": 0,
+      "momentum": -1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "LLY": {
-      "total": 2,
-      "trend": 2,
-      "momentum": 0,
+      "total": 0,
+      "trend": 1,
+      "momentum": -1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "HD": {
-      "total": 2,
-      "trend": 2,
-      "momentum": 0,
+      "total": 0,
+      "trend": 1,
+      "momentum": -1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "COST": {
-      "total": 2,
-      "trend": 2,
-      "momentum": 0,
+      "total": 0,
+      "trend": 1,
+      "momentum": -1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "SPY": {
+      "total": -3,
+      "trend": -1,
+      "momentum": -2,
+      "action": "STAY OUT / AVOID",
+      "rationale": "Negative structure and momentum, no signs of turning."
+    },
+    "QQQ": {
       "total": -1,
       "trend": -1,
       "momentum": 0,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
-    "QQQ": {
-      "total": 0,
-      "trend": -1,
-      "momentum": 1,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
-    },
     "IWM": {
-      "total": 0,
+      "total": -3,
       "trend": -1,
-      "momentum": 1,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "momentum": -2,
+      "action": "STAY OUT / AVOID",
+      "rationale": "Negative structure and momentum, no signs of turning."
     },
     "RSP": {
-      "total": 4,
-      "trend": 2,
-      "momentum": 2,
-      "action": "WAIT (do not chase)",
-      "rationale": "Healthy trend but no fresh entry trigger."
+      "total": -1,
+      "trend": 1,
+      "momentum": -2,
+      "action": "OBSERVE",
+      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLK": {
       "total": -1,
@@ -178,58 +184,58 @@
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLE": {
-      "total": 2,
-      "trend": 1,
-      "momentum": 1,
-      "action": "WAIT (do not chase)",
-      "rationale": "Healthy trend but no fresh entry trigger."
-    },
-    "XLF": {
       "total": 0,
-      "trend": 1,
-      "momentum": -1,
-      "action": "HOLD / OBSERVE",
+      "trend": 0,
+      "momentum": 0,
+      "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
+    "XLF": {
+      "total": -1,
+      "trend": 1,
+      "momentum": -2,
+      "action": "EXIT",
+      "rationale": "Bearish momentum RELENTLESS."
+    },
     "XLV": {
-      "total": 1,
-      "trend": 2,
-      "momentum": -1,
+      "total": -1,
+      "trend": 1,
+      "momentum": -2,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLI": {
-      "total": 1,
-      "trend": 0,
-      "momentum": 1,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "total": -2,
+      "trend": -2,
+      "momentum": 0,
+      "action": "STAY OUT / AVOID",
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "XLP": {
-      "total": 1,
-      "trend": 2,
+      "total": 0,
+      "trend": 1,
       "momentum": -1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLY": {
-      "total": 0,
+      "total": -1,
       "trend": 1,
-      "momentum": -1,
+      "momentum": -2,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLU": {
-      "total": 0,
-      "trend": 1,
-      "momentum": -1,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "total": -2,
+      "trend": 0,
+      "momentum": -2,
+      "action": "STAY OUT / AVOID",
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "HYG": {
-      "total": -1,
-      "trend": -1,
-      "momentum": 0,
+      "total": -4,
+      "trend": -2,
+      "momentum": -2,
       "action": "STAY OUT / AVOID",
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
@@ -237,193 +243,192 @@
       "total": 2,
       "trend": 0,
       "momentum": 2,
-      "action": "RE-ENTRY (new cycle)",
-      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
+      "action": "OBSERVE",
+      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "TLT": {
-      "total": 0,
+      "total": 2,
       "trend": 0,
-      "momentum": 0,
+      "momentum": 2,
       "action": "RE-ENTRY (new cycle)",
       "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
     },
     "GLD": {
-      "total": 0,
-      "trend": -1,
-      "momentum": 1,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "total": -2,
+      "trend": -2,
+      "momentum": 0,
+      "action": "STAY OUT / AVOID",
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     }
   },
   "headlines": [
     {
       "ticker": "NVDA",
-      "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-09T21:57:06Z",
-      "link": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html"
+      "published": "2026-12-11T09:18:20Z",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
     },
     {
       "ticker": "NVDA",
-      "title": "Nvidia lists losing Jensen Huang, investigations as new risk factors in delayed 10-Q filing",
+      "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-09T22:48:19Z",
-      "link": "https://finance.yahoo.com/technology/article/nvidia-lists-losing-jensen-huang-investigations-as-new-risk-factors-in-delayed-10-q-filing-224819578.html"
+      "published": "2026-12-11T11:00:00Z",
+      "link": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html"
     },
     {
       "ticker": "NVDA",
-      "title": "Nvidia board cuts CEO Jensen Huang's salary to $1 amid investigations",
-      "publisher": "Yahoo Finance Video",
-      "published": "2026-12-09T22:14:08Z",
-      "link": "https://finance.yahoo.com/video/nvidia-board-cuts-ceo-jensen-huangs-salary-to-1-amid-investigations-221408494.html"
-    },
-    {
-      "ticker": "V",
-      "title": "EU institutions agree on legal framework for digital euro",
-      "publisher": "Reuters",
-      "published": "2026-12-10T03:23:32Z",
-      "link": "https://finance.yahoo.com/economy/policy/articles/eu-institutions-agree-legal-framework-031645523.html"
-    },
-    {
-      "ticker": "V",
-      "title": "Here\u2019s Why Visa is Among the Stocks Billionaire Seth Klarman Trusts With Nearly His Entire 13F Portfolio",
-      "publisher": "Insider Monkey",
-      "published": "2026-12-09T23:01:23Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-visa-among-stocks-billionaire-230123255.html"
-    },
-    {
-      "ticker": "V",
-      "title": "Visa (V) Stock Looks Near Fair Value Today",
-      "publisher": "Simply Wall St.",
-      "published": "2026-12-09T17:11:28Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-looks-near-171128552.html"
-    },
-    {
-      "ticker": "RSP",
-      "title": "Should You Invest in the Invesco S&P 500 Equal Weight Consumer Discretionary ETF (RSPD)?",
-      "publisher": "Zacks",
-      "published": "2026-12-09T10:20:02Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/invest-invesco-p-500-equal-102002618.html"
-    },
-    {
-      "ticker": "RSP",
-      "title": "Should You Invest in the Invesco S&P 500 Equal Weight Industrials ETF (RSPN)?",
-      "publisher": "Zacks",
-      "published": "2026-12-09T10:20:01Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/invest-invesco-p-500-equal-102001201.html"
-    },
-    {
-      "ticker": "RSP",
-      "title": "Is Invesco S&P 500 Equal Weight ETF (RSP) a Strong ETF Right Now?",
-      "publisher": "Zacks",
-      "published": "2026-12-08T10:20:02Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/invesco-p-500-equal-weight-102002136.html"
-    },
-    {
-      "ticker": "MSFT",
-      "title": "Bull of the Day: Take-Two Interactive (TTWO)",
-      "publisher": "Zacks",
-      "published": "2026-12-10T08:00:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bull-day-two-interactive-ttwo-080000264.html"
-    },
-    {
-      "ticker": "MSFT",
-      "title": "Investors are bailing on Marvell, but its CEO isn't",
-      "publisher": "TheStreet",
-      "published": "2026-12-10T02:03:00Z",
-      "link": "https://www.thestreet.com/investing/stocks/investors-are-bailing-on-marvell-but-its-ceo-isnt"
-    },
-    {
-      "ticker": "MSFT",
-      "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
-      "publisher": "Simply Wall St.",
-      "published": "2026-12-10T01:17:45Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/core-scientific-corz-names-brittany-011745233.html"
-    },
-    {
-      "ticker": "AVGO",
-      "title": "Broadcom stock climbs on strong outlook, revenue and earnings beats",
+      "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-09T18:34:59Z",
-      "link": "https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html"
+      "published": "2026-12-11T10:21:34Z",
+      "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html"
     },
     {
-      "ticker": "AVGO",
-      "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
+      "ticker": "V",
+      "title": "The Nasdaq Is in a Correction. These 2 Stocks to Buy and Hold Through 2030 Have Soared.",
+      "publisher": "Motley Fool",
+      "published": "2026-12-11T10:26:01Z",
+      "link": "https://www.fool.com/investing/2026/12/11/the-nasdaq-is-in-a-correction-these-2-stocks-to-buy-and-hold-through-2030-have-soared/"
+    },
+    {
+      "ticker": "V",
+      "title": "These 9 crowded \u2019quality havens\u2019 are exposed to a bond rotation: BofA\u2019s Hartnett",
+      "publisher": "Investing.com",
+      "published": "2026-12-11T09:32:09Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html"
+    },
+    {
+      "ticker": "V",
+      "title": "Fintech Plaid eyes IPO in early 2027 at $15 bln valuation, WSJ reports",
+      "publisher": "Investing.com",
+      "published": "2026-12-11T03:35:45Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/fintech-plaid-eyes-ipo-early-033545266.html"
+    },
+    {
+      "ticker": "HYG",
+      "title": "What\u2019s the Tax Bill on $7,125 a Month in Dividend Income? The Taxable Account vs. Roth IRA Math",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-11-26T17:03:26Z",
+      "link": "https://247wallst.com/personal-finance/2026/11/26/whats-the-tax-bill-on-7125-a-month-in-dividend-income-the-taxable-account-vs-roth-ira-math/"
+    },
+    {
+      "ticker": "HYG",
+      "title": "How to Build $9,450 a Month in Dividend Income Without Selling a Single Share",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-11-19T17:51:54Z",
+      "link": "https://247wallst.com/personal-finance/2026/11/19/how-to-build-9450-a-month-in-dividend-income-without-selling-a-single-share/"
+    },
+    {
+      "ticker": "HYG",
+      "title": "Junk Bonds, Emerging Markets and Foreign Debt: 3 Monthly Checks and the Risk Behind Them",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-11-16T21:07:00Z",
+      "link": "https://247wallst.com/investing/etf/2026/11/16/junk-bonds-emerging-markets-and-foreign-debt-3-monthly-checks-and-the-risk-behind-them/"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability",
+      "publisher": "GuruFocus.com",
+      "published": "2026-12-11T10:54:11Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-alert-microsoft-scrambles-105411692.html"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-09T09:17:41Z",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+      "published": "2026-12-10T17:52:29Z",
+      "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+    },
+    {
+      "ticker": "MSFT",
+      "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019",
+      "publisher": "Benzinga Private Markets",
+      "published": "2026-12-11T09:59:38Z",
+      "link": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "This Week In Electric Vehicles - Hubber Powers Up Urban Infrastructure With $20M Investment",
+      "publisher": "Simply Wall St.",
+      "published": "2026-12-11T10:39:26Z",
+      "link": "https://finance.yahoo.com/energy/articles/week-electric-vehicles-hubber-powers-103926395.html"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Elon Musk Is Saving Tesla's Best Chip for Optimus. Here's the Supplier That Wins.",
+      "publisher": "Motley Fool",
+      "published": "2026-12-11T10:26:01Z",
+      "link": "https://www.fool.com/investing/2026/12/11/elon-musk-is-saving-teslas-best-chip-for-optimus-heres-the-supplier-that-wins/"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-10T17:52:29Z",
+      "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
     },
     {
       "ticker": "AVGO",
-      "title": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut'",
+      "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-10T13:31:38Z",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-market-digests-ai-financing-concerns-hawkish-fed-signals-211135027.html"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-11T11:00:00Z",
+      "link": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-10T17:52:29Z",
+      "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+    },
+    {
+      "ticker": "JPM",
+      "title": "Genius Sports (GENI) Stock Sees Modest Fair Value Cut As Analysts Weigh Growth Risks",
+      "publisher": "Simply Wall St.",
+      "published": "2026-12-11T07:07:21Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/genius-sports-geni-stock-sees-070721699.html"
+    },
+    {
+      "ticker": "JPM",
+      "title": "JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It \u201cGood Volatile.\u201d Time to Load Up?",
+      "publisher": "TIKR",
+      "published": "2026-12-11T04:59:54Z",
+      "link": "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-qj2j6j6h"
+    },
+    {
+      "ticker": "JPM",
+      "title": "UPS Is Up 14% in a Year. J.P. Morgan Says That\u2019s Enough",
+      "publisher": "TIKR",
+      "published": "2026-12-10T22:39:06Z",
+      "link": "https://www.tikr.com/blog/ups-is-up-14-in-a-year-j-p-morgan-says-thats-enough?ref=yahoofinance&tlnk=yf-261210-qc3hrw2x"
+    },
+    {
+      "ticker": "SPY",
+      "title": "Morgan Stanley\u2019s Mike Wilson Says New \u2018Cyclical Bull\u2019 Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
       "publisher": "Benzinga",
-      "published": "2026-12-10T07:41:34Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/broadcom-ceo-hock-tan-only-074134865.html"
+      "published": "2026-12-11T04:30:05Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-says-043005391.html"
     },
     {
-      "ticker": "JPM",
-      "title": "The Zacks Analyst Blog Highlights Morgan Stanley, JPMorgan and Goldman Sachs",
-      "publisher": "Zacks",
-      "published": "2026-12-10T06:04:00Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-morgan-060400403.html"
-    },
-    {
-      "ticker": "JPM",
-      "title": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
-      "publisher": "The Wall Street Journal",
-      "published": "2026-12-10T02:00:00Z",
-      "link": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "ticker": "JPM",
-      "title": "How Bank of America\u2019s Message to Wall Street Fell Flat",
-      "publisher": "Barrons.com",
-      "published": "2026-12-09T21:59:00Z",
-      "link": "https://www.barrons.com/articles/bank-of-america-stock-price-ceo-brian-moynihan-c6c95508?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Google Backs Upgrade of 16 Hydropower Plants in Japan",
-      "publisher": "Oilprice.com",
-      "published": "2026-12-10T08:15:00Z",
-      "link": "https://finance.yahoo.com/energy/articles/google-backs-upgrade-16-hydropower-081500774.html"
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Fervo Energy (FRVO) Could Be 55% Undervalued Following Its Google Power Deal",
-      "publisher": "Simply Wall St.",
-      "published": "2026-12-10T08:12:56Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fervo-energy-frvo-could-55-081256111.html"
-    },
-    {
-      "ticker": "GOOGL",
-      "title": "Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: \u2018Communication-Services And Technology Most Undervalued\u2019",
+      "ticker": "SPY",
+      "title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes \u2014 NVDA, AFRM, HIMS, CAT In Focus",
       "publisher": "Stocktwits",
-      "published": "2026-12-10T07:38:10Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx"
+      "published": "2026-12-11T00:12:25Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-risks-around-ai-funding-emerge-amid-bets-for-more-rate-hikes-nvda-afrm-hims-cat-in-focus/cN5FqyUR9Ua"
     },
     {
-      "ticker": "META",
-      "title": "Meta Faces UK Antitrust Probe Over Alleged Restrictions on Rival AI Assistants in WhatsApp",
-      "publisher": "International Business Times",
-      "published": "2026-12-10T01:34:02Z",
-      "link": "https://www.ibtimes.com/uk-antitrust-probe-meta-whatsapp-ai-assistants-3810702"
-    },
-    {
-      "ticker": "META",
-      "title": "Broadcom stock climbs on strong outlook, revenue and earnings beats",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-09T18:34:59Z",
-      "link": "https://finance.yahoo.com/markets/article/broadcom-stock-climbs-on-strong-outlook-revenue-and-earnings-beats-094354142.html"
-    },
-    {
-      "ticker": "META",
-      "title": "Meta Platforms (META) Stock Sinks As Market Gains: Here's Why",
-      "publisher": "Zacks",
-      "published": "2026-12-09T21:45:05Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-stock-sinks-214505599.html"
+      "ticker": "SPY",
+      "title": "Jim Cramer Says Wall Street Keeps Underestimating Fed Chair Kevin Warsh",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-10T22:07:02Z",
+      "link": "https://247wallst.com/investing/2026/12/10/jim-cramer-says-wall-street-keeps-underestimating-fed-chair-kevin-warsh/"
     }
-  ],
-  "intraday_mark": true
+  ]
 }
