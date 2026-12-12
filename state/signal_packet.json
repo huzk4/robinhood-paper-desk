@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "mode": "advisory",
-  "nav": 99470.2,
+  "nav": 99487.17,
   "cash": 90001.24,
-  "drawdown_from_peak": 0.0071,
+  "drawdown_from_peak": 0.0069,
   "halted": false,
   "macro": {
     "score": 0,
@@ -430,5 +430,6 @@
       "published": "2026-12-10T22:07:02Z",
       "link": "https://247wallst.com/investing/2026/12/10/jim-cramer-says-wall-street-keeps-underestimating-fed-chair-kevin-warsh/"
     }
-  ]
+  ],
+  "intraday_mark": true
 }
