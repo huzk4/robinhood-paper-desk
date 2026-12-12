@@ -33,13 +33,7 @@
       "side": "sell",
       "ticker": "XLF",
       "shares": 85.7412,
-      "reason": "EXIT (score -1)"
-    },
-    {
-      "side": "buy",
-      "ticker": "TLT",
-      "shares": 97.5796,
-      "reason": "RE-ENTRY (new cycle) (score +2)"
+      "reason": "EXIT (score -2)"
     }
   ],
   "scores": {
@@ -61,8 +55,8 @@
       "total": -4,
       "trend": -2,
       "momentum": -2,
-      "action": "STAY OUT / AVOID",
-      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
+      "action": "TACTICAL REBOUND (counter-trend)",
+      "rationale": "Rebound signals within a death-cross: tactical trade, NOT a new cycle."
     },
     "AMZN": {
       "total": -1,
@@ -79,9 +73,9 @@
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "META": {
-      "total": 2,
+      "total": 3,
       "trend": 1,
-      "momentum": 1,
+      "momentum": 2,
       "action": "WAIT (do not chase)",
       "rationale": "Healthy trend but no fresh entry trigger."
     },
@@ -93,11 +87,11 @@
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "AVGO": {
-      "total": -3,
-      "trend": -2,
-      "momentum": -1,
-      "action": "STAY OUT / AVOID",
-      "rationale": "Negative structure and momentum, no signs of turning."
+      "total": 1,
+      "trend": -1,
+      "momentum": 2,
+      "action": "OBSERVE",
+      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "JPM": {
       "total": -3,
@@ -107,11 +101,11 @@
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "V": {
-      "total": 4,
+      "total": 2,
       "trend": 2,
-      "momentum": 2,
-      "action": "WAIT (do not chase)",
-      "rationale": "Healthy trend but no fresh entry trigger."
+      "momentum": 0,
+      "action": "OBSERVE",
+      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "UNH": {
       "total": -2,
@@ -121,11 +115,11 @@
       "rationale": "Negative structure and momentum, no signs of turning."
     },
     "XOM": {
-      "total": -1,
+      "total": -2,
       "trend": 0,
-      "momentum": -1,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "momentum": -2,
+      "action": "STAY OUT / AVOID",
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "LLY": {
       "total": 0,
@@ -184,15 +178,15 @@
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLE": {
-      "total": 0,
+      "total": -2,
       "trend": 0,
-      "momentum": 0,
+      "momentum": -2,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLF": {
-      "total": -1,
-      "trend": 1,
+      "total": -2,
+      "trend": 0,
       "momentum": -2,
       "action": "EXIT",
       "rationale": "Bearish momentum RELENTLESS."
@@ -205,16 +199,16 @@
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLI": {
-      "total": -2,
+      "total": -4,
       "trend": -2,
-      "momentum": 0,
+      "momentum": -2,
       "action": "STAY OUT / AVOID",
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "XLP": {
-      "total": 0,
+      "total": -1,
       "trend": 1,
-      "momentum": -1,
+      "momentum": -2,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
@@ -250,59 +244,73 @@
       "total": 2,
       "trend": 0,
       "momentum": 2,
-      "action": "RE-ENTRY (new cycle)",
-      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
+      "action": "OBSERVE",
+      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "GLD": {
-      "total": -2,
+      "total": -1,
       "trend": -2,
-      "momentum": 0,
-      "action": "STAY OUT / AVOID",
-      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
+      "momentum": 1,
+      "action": "OBSERVE",
+      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     }
   },
   "headlines": [
     {
       "ticker": "NVDA",
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-11T09:18:20Z",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+      "title": "Anthropic is winning as cracks emerge in the AI boom",
+      "publisher": "Yahoo Finance Video",
+      "published": "2026-12-11T22:13:10Z",
+      "link": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html"
     },
     {
       "ticker": "NVDA",
-      "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-11T11:00:00Z",
-      "link": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html"
-    },
-    {
-      "ticker": "NVDA",
-      "title": "AI stocks are getting hammered. Data center delays and power grid fears are why",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-11T10:21:34Z",
-      "link": "https://finance.yahoo.com/technology/article/ai-stocks-are-getting-hammered-data-center-delays-and-power-grid-fears-are-why-102134322.html"
-    },
-    {
-      "ticker": "V",
-      "title": "The Nasdaq Is in a Correction. These 2 Stocks to Buy and Hold Through 2030 Have Soared.",
+      "title": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.",
       "publisher": "Motley Fool",
-      "published": "2026-12-11T10:26:01Z",
-      "link": "https://www.fool.com/investing/2026/12/11/the-nasdaq-is-in-a-correction-these-2-stocks-to-buy-and-hold-through-2030-have-soared/"
+      "published": "2026-12-12T11:18:01Z",
+      "link": "https://www.fool.com/investing/2026/12/12/not-bitcoin-not-ethereum-this-will-be-the-top-cryptocurrency-of-2027/"
     },
     {
-      "ticker": "V",
-      "title": "These 9 crowded \u2019quality havens\u2019 are exposed to a bond rotation: BofA\u2019s Hartnett",
-      "publisher": "Investing.com",
-      "published": "2026-12-11T09:32:09Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/9-crowded-quality-havens-exposed-093209041.html"
+      "ticker": "NVDA",
+      "title": "Should You Buy Mastercard Stock With $10,000 in December?",
+      "publisher": "Motley Fool",
+      "published": "2026-12-12T11:18:01Z",
+      "link": "https://www.fool.com/investing/2026/12/12/should-you-buy-mastercard-stock-with-usd10-000-in-december/"
     },
     {
-      "ticker": "V",
-      "title": "Fintech Plaid eyes IPO in early 2027 at $15 bln valuation, WSJ reports",
+      "ticker": "XLI",
+      "title": "3 ETFs For Caterpillar As The Construction Boom Takes Shape",
+      "publisher": "Simply Wall St.",
+      "published": "2026-12-10T17:13:39Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-caterpillar-construction-boom-171339540.html"
+    },
+    {
+      "ticker": "XLI",
+      "title": "Which equity sectors look best positioned to lead the market in 2027?",
       "publisher": "Investing.com",
-      "published": "2026-12-11T03:35:45Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/fintech-plaid-eyes-ipo-early-033545266.html"
+      "published": "2026-12-09T14:40:42Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-sectors-look-best-positioned-144042994.html"
+    },
+    {
+      "ticker": "XLI",
+      "title": "GE Vernova Stock: Is GEV Outperforming the Industrial Sector?",
+      "publisher": "Barchart",
+      "published": "2026-12-08T04:57:57Z",
+      "link": "https://www.barchart.com/story/news/9179221/ge-vernova-stock-is-gev-outperforming-the-industrial-sector"
+    },
+    {
+      "ticker": "HYG",
+      "title": "Uncle Sam, Blue Chips and Junk Borrowers Pay Interest to These Funds: $90,000 Across These 3 Bond ETFs Pays More Than $4,400 a Year",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-11T21:36:15Z",
+      "link": "https://247wallst.com/investing/2026/12/11/uncle-sam-blue-chips-and-junk-borrowers-pay-interest-to-these-funds-90000-across-these-3-bond-etfs-pays-more-than-4400-a-year/"
+    },
+    {
+      "ticker": "HYG",
+      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+      "publisher": "MarketWatch",
+      "published": "2026-12-11T11:51:00Z",
+      "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da"
     },
     {
       "ticker": "HYG",
@@ -312,124 +320,109 @@
       "link": "https://247wallst.com/personal-finance/2026/11/26/whats-the-tax-bill-on-7125-a-month-in-dividend-income-the-taxable-account-vs-roth-ira-math/"
     },
     {
-      "ticker": "HYG",
-      "title": "How to Build $9,450 a Month in Dividend Income Without Selling a Single Share",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-11-19T17:51:54Z",
-      "link": "https://247wallst.com/personal-finance/2026/11/19/how-to-build-9450-a-month-in-dividend-income-without-selling-a-single-share/"
-    },
-    {
-      "ticker": "HYG",
-      "title": "Junk Bonds, Emerging Markets and Foreign Debt: 3 Monthly Checks and the Risk Behind Them",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-11-16T21:07:00Z",
-      "link": "https://247wallst.com/investing/etf/2026/11/16/junk-bonds-emerging-markets-and-foreign-debt-3-monthly-checks-and-the-risk-behind-them/"
+      "ticker": "MSFT",
+      "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-11T20:39:25Z",
+      "link": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html"
     },
     {
       "ticker": "MSFT",
-      "title": "MSFT Stock Alert: Microsoft Scrambles to Fix Actively Exploited Server Vulnerability",
-      "publisher": "GuruFocus.com",
-      "published": "2026-12-11T10:54:11Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-alert-microsoft-scrambles-105411692.html"
+      "title": "Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
+      "publisher": "BeInCrypto",
+      "published": "2026-12-12T08:16:15Z",
+      "link": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/?utm_source=yahoo&utm_medium=syndication"
     },
     {
       "ticker": "MSFT",
-      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-10T17:52:29Z",
-      "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
-    },
-    {
-      "ticker": "MSFT",
-      "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington\u2019s Potential Open-Weight AI Crackdown: \u2018Too Much Money on the Line\u2019",
-      "publisher": "Benzinga Private Markets",
-      "published": "2026-12-11T09:59:38Z",
-      "link": "https://www.benzinga.com/markets/tech/26/12/64066007/nvidia-microsoft-reportedly-rally-big-tech-to-fight-washingtons-potential-open-weight-ai-crackdown-too-much-money-on-the-line?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral"
-    },
-    {
-      "ticker": "TSLA",
-      "title": "This Week In Electric Vehicles - Hubber Powers Up Urban Infrastructure With $20M Investment",
-      "publisher": "Simply Wall St.",
-      "published": "2026-12-11T10:39:26Z",
-      "link": "https://finance.yahoo.com/energy/articles/week-electric-vehicles-hubber-powers-103926395.html"
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Elon Musk Is Saving Tesla's Best Chip for Optimus. Here's the Supplier That Wins.",
-      "publisher": "Motley Fool",
-      "published": "2026-12-11T10:26:01Z",
-      "link": "https://www.fool.com/investing/2026/12/11/elon-musk-is-saving-teslas-best-chip-for-optimus-heres-the-supplier-that-wins/"
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-10T17:52:29Z",
-      "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
-    },
-    {
-      "ticker": "AVGO",
-      "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-10T13:31:38Z",
-      "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-market-digests-ai-financing-concerns-hawkish-fed-signals-211135027.html"
-    },
-    {
-      "ticker": "AVGO",
-      "title": "Fed rate hike lands at the worst possible moment for the anxious AI trade",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-11T11:00:00Z",
-      "link": "https://finance.yahoo.com/technology/article/fed-rate-hike-lands-at-the-worst-possible-moment-for-the-anxious-ai-trade-110000670.html"
-    },
-    {
-      "ticker": "AVGO",
-      "title": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-10T17:52:29Z",
-      "link": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
-    },
-    {
-      "ticker": "JPM",
-      "title": "Genius Sports (GENI) Stock Sees Modest Fair Value Cut As Analysts Weigh Growth Risks",
-      "publisher": "Simply Wall St.",
-      "published": "2026-12-11T07:07:21Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/genius-sports-geni-stock-sees-070721699.html"
-    },
-    {
-      "ticker": "JPM",
-      "title": "JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It \u201cGood Volatile.\u201d Time to Load Up?",
-      "publisher": "TIKR",
-      "published": "2026-12-11T04:59:54Z",
-      "link": "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-qj2j6j6h"
-    },
-    {
-      "ticker": "JPM",
-      "title": "UPS Is Up 14% in a Year. J.P. Morgan Says That\u2019s Enough",
-      "publisher": "TIKR",
-      "published": "2026-12-10T22:39:06Z",
-      "link": "https://www.tikr.com/blog/ups-is-up-14-in-a-year-j-p-morgan-says-thats-enough?ref=yahoofinance&tlnk=yf-261210-qc3hrw2x"
-    },
-    {
-      "ticker": "SPY",
-      "title": "Morgan Stanley\u2019s Mike Wilson Says New \u2018Cyclical Bull\u2019 Began in November, Sees S&P 500 Hitting 8,700 as Early as June 2027",
-      "publisher": "Benzinga",
-      "published": "2026-12-11T04:30:05Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-mike-wilson-says-043005391.html"
-    },
-    {
-      "ticker": "SPY",
-      "title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes \u2014 NVDA, AFRM, HIMS, CAT In Focus",
+      "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
       "publisher": "Stocktwits",
-      "published": "2026-12-11T00:12:25Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-risks-around-ai-funding-emerge-amid-bets-for-more-rate-hikes-nvda-afrm-hims-cat-in-focus/cN5FqyUR9Ua"
+      "published": "2026-12-12T05:57:57Z",
+      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI"
+    },
+    {
+      "ticker": "META",
+      "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
+      "publisher": "Motley Fool",
+      "published": "2026-12-12T11:05:02Z",
+      "link": "https://www.fool.com/investing/2026/12/12/2-no-brainer-ai-stocks-to-buy-hand-over-fist-for-2027/"
+    },
+    {
+      "ticker": "META",
+      "title": "Opinion: \u201cThe Best Days of the AI Trade Are Now in the Rearview Mirror.\u201d Nvidia Holders, Brace Yourselves",
+      "publisher": "TIKR",
+      "published": "2026-12-12T08:36:09Z",
+      "link": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g"
+    },
+    {
+      "ticker": "META",
+      "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
+      "publisher": "Insider Monkey",
+      "published": "2026-12-12T02:19:09Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla Has \u201cRelatively Flat Revenues, Declining Free Cash Flow,\u201d per a Top VC. Optimus and Cybercab Have to Fix That",
+      "publisher": "TIKR",
+      "published": "2026-12-12T09:51:00Z",
+      "link": "https://www.tikr.com/blog/tesla-has-relatively-flat-revenues-declining-free-cash-flow-per-a-top-vc-optimus-and-cybercab-have-to-fix-that?ref=yahoofinance&tlnk=yf-261212-478f8pg2"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Ross Gerber Praises Rivian\u2019s Anthropic Claude Integration, Takes a Swipe at Tesla: \u2018Love the Direction\u2019",
+      "publisher": "Benzinga",
+      "published": "2026-12-12T04:30:05Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-praises-rivian-anthropic-043005349.html"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
+      "publisher": "Motley Fool",
+      "published": "2026-12-12T03:35:02Z",
+      "link": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/"
+    },
+    {
+      "ticker": "JPM",
+      "title": "Correcties en aanvullingen",
+      "publisher": "The Wall Street Journal",
+      "published": "2026-12-12T02:53:00Z",
+      "link": "https://www.wsj.com/articles/corrections-amplifications-ce5ea943?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "ticker": "JPM",
+      "title": "Corrections et amplifications",
+      "publisher": "The Wall Street Journal",
+      "published": "2026-12-12T02:52:00Z",
+      "link": "https://www.wsj.com/articles/corrections-amplifications-ce5ea943?siteid=yhoof2&yptr=yahoo"
+    },
+    {
+      "ticker": "JPM",
+      "title": "17% Upside for AppLovin? JPMorgan Thinks So, and Here\u2019s How",
+      "publisher": "TIKR",
+      "published": "2026-12-12T00:35:30Z",
+      "link": "https://www.tikr.com/blog/20-upside-for-applovin-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261211-53rm9f9p"
     },
     {
       "ticker": "SPY",
-      "title": "Jim Cramer Says Wall Street Keeps Underestimating Fed Chair Kevin Warsh",
+      "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
       "publisher": "24/7 Wall St.",
-      "published": "2026-12-10T22:07:02Z",
-      "link": "https://247wallst.com/investing/2026/12/10/jim-cramer-says-wall-street-keeps-underestimating-fed-chair-kevin-warsh/"
+      "published": "2026-12-11T19:33:20Z",
+      "link": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/"
+    },
+    {
+      "ticker": "SPY",
+      "title": "Skydance Stock Was the S&P 500\u2019s Best on a Brutal Day, and an Insider Is Buying",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-11T19:08:16Z",
+      "link": "https://247wallst.com/investing/2026/12/11/skydance-stock-was-the-sp-500s-best-on-a-brutal-day-and-an-insider-is-buying/"
+    },
+    {
+      "ticker": "SPY",
+      "title": "How Long Did 27 Market Sell-Offs Last?",
+      "publisher": "Trefis",
+      "published": "2026-12-11T17:26:48Z",
+      "link": "https://www.trefis.com/stock/spy/articles/633813/how-long-did-27-market-sell-offs-last/2026-12-11"
     }
-  ],
-  "intraday_mark": true
+  ]
 }

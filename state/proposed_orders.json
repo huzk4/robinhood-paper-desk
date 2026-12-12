@@ -3,12 +3,6 @@
     "side": "sell",
     "ticker": "XLF",
     "shares": 85.7412,
-    "reason": "EXIT (score -1)"
-  },
-  {
-    "side": "buy",
-    "ticker": "TLT",
-    "shares": 97.5796,
-    "reason": "RE-ENTRY (new cycle) (score +2)"
+    "reason": "EXIT (score -2)"
   }
 ]
