@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "mode": "advisory",
-  "nav": 99448.47,
+  "nav": 99433.45,
   "cash": 90001.24,
-  "drawdown_from_peak": 0.0073,
+  "drawdown_from_peak": 0.0075,
   "halted": false,
   "macro": {
     "score": 0,
@@ -31,9 +31,15 @@
   "proposed_orders": [
     {
       "side": "sell",
+      "ticker": "AMZN",
+      "shares": 19.1344,
+      "reason": "HOLD / OBSERVE (score -2)"
+    },
+    {
+      "side": "sell",
       "ticker": "XLF",
       "shares": 85.7412,
-      "reason": "EXIT (score -2)"
+      "reason": "EXIT (score -3)"
     }
   ],
   "scores": {
@@ -48,40 +54,40 @@
       "total": -3,
       "trend": -1,
       "momentum": -2,
-      "action": "STAY OUT / AVOID",
-      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
+      "action": "RE-ENTRY (new cycle)",
+      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
     },
     "NVDA": {
       "total": -4,
       "trend": -2,
       "momentum": -2,
-      "action": "TACTICAL REBOUND (counter-trend)",
-      "rationale": "Rebound signals within a death-cross: tactical trade, NOT a new cycle."
+      "action": "STAY OUT / AVOID",
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "AMZN": {
-      "total": -1,
-      "trend": 1,
+      "total": -2,
+      "trend": 0,
       "momentum": -2,
       "action": "HOLD / OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "GOOGL": {
-      "total": -2,
+      "total": -4,
       "trend": -2,
-      "momentum": 0,
+      "momentum": -2,
       "action": "STAY OUT / AVOID",
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "META": {
-      "total": 3,
-      "trend": 1,
+      "total": 4,
+      "trend": 2,
       "momentum": 2,
       "action": "WAIT (do not chase)",
       "rationale": "Healthy trend but no fresh entry trigger."
     },
     "TSLA": {
-      "total": -3,
-      "trend": -1,
+      "total": -4,
+      "trend": -2,
       "momentum": -2,
       "action": "STAY OUT / AVOID",
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
@@ -101,18 +107,18 @@
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "V": {
-      "total": 2,
-      "trend": 2,
-      "momentum": 0,
+      "total": 0,
+      "trend": 1,
+      "momentum": -1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "UNH": {
-      "total": -2,
+      "total": -3,
       "trend": -1,
-      "momentum": -1,
+      "momentum": -2,
       "action": "STAY OUT / AVOID",
-      "rationale": "Negative structure and momentum, no signs of turning."
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "XOM": {
       "total": -2,
@@ -129,16 +135,16 @@
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "HD": {
-      "total": 0,
+      "total": -1,
       "trend": 1,
-      "momentum": -1,
+      "momentum": -2,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "COST": {
-      "total": 0,
+      "total": -1,
       "trend": 1,
-      "momentum": -1,
+      "momentum": -2,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
@@ -147,46 +153,46 @@
       "trend": -1,
       "momentum": -2,
       "action": "STAY OUT / AVOID",
-      "rationale": "Negative structure and momentum, no signs of turning."
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "QQQ": {
-      "total": -1,
-      "trend": -1,
-      "momentum": 0,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "total": -4,
+      "trend": -2,
+      "momentum": -2,
+      "action": "STAY OUT / AVOID",
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "IWM": {
       "total": -3,
       "trend": -1,
       "momentum": -2,
       "action": "STAY OUT / AVOID",
-      "rationale": "Negative structure and momentum, no signs of turning."
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "RSP": {
-      "total": -1,
-      "trend": 1,
+      "total": -2,
+      "trend": 0,
       "momentum": -2,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "action": "STAY OUT / AVOID",
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "XLK": {
-      "total": -1,
+      "total": -3,
       "trend": -1,
-      "momentum": 0,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "momentum": -2,
+      "action": "STAY OUT / AVOID",
+      "rationale": "Negative structure and momentum, no signs of turning."
     },
     "XLE": {
       "total": -2,
       "trend": 0,
       "momentum": -2,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "action": "STAY OUT / AVOID",
+      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "XLF": {
-      "total": -2,
-      "trend": 0,
+      "total": -3,
+      "trend": -1,
       "momentum": -2,
       "action": "EXIT",
       "rationale": "Bearish momentum RELENTLESS."
@@ -213,15 +219,15 @@
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLY": {
-      "total": -1,
-      "trend": 1,
+      "total": -2,
+      "trend": 0,
       "momentum": -2,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLU": {
-      "total": -2,
-      "trend": 0,
+      "total": -3,
+      "trend": -1,
       "momentum": -2,
       "action": "STAY OUT / AVOID",
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
@@ -241,16 +247,16 @@
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "TLT": {
-      "total": 2,
-      "trend": 0,
+      "total": 3,
+      "trend": 1,
       "momentum": 2,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "action": "WAIT (do not chase)",
+      "rationale": "Healthy trend but no fresh entry trigger."
     },
     "GLD": {
-      "total": -1,
+      "total": -2,
       "trend": -2,
-      "momentum": 1,
+      "momentum": 0,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     }
@@ -258,24 +264,115 @@
   "headlines": [
     {
       "ticker": "NVDA",
-      "title": "Anthropic is winning as cracks emerge in the AI boom",
+      "title": "Nvidia stopping shipments of approved AI chips to China: Report",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-15T15:09:41Z",
+      "link": "https://finance.yahoo.com/technology/article/nvidia-stopping-shipments-of-approved-ai-chips-to-china-report-150941191.html"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-15T14:16:49Z",
+      "link": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html"
+    },
+    {
+      "ticker": "NVDA",
+      "title": "Nvidia's valuation has collapsed, and this chart reveals just how brutal it has gotten",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-15T10:27:04Z",
+      "link": "https://finance.yahoo.com/markets/article/nvidias-valuation-has-collapsed-and-this-chart-reveals-just-how-brutal-it-has-gotten-102704594.html"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
+      "publisher": "MarketBeat",
+      "published": "2026-12-15T15:35:00Z",
+      "link": "https://www.marketbeat.com/articles/cybersecurity-is-defying-the-tech-sell-off-3-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Anthropic Soars 7% on Lockup Day as Oracle Lifts AI: JPMorgan Sees \u201cA Notable but Temporary Overhang\u201d",
+      "publisher": "TIKR",
+      "published": "2026-12-15T15:25:59Z",
+      "link": "https://www.tikr.com/blog/anthropic-soars-7-on-lockup-day-as-oracle-lifts-ai-jpmorgan-sees-a-notable-but-temporary-overhang?ref=yahoofinance&tlnk=yf-261215-mh422vx9"
+    },
+    {
+      "ticker": "GOOGL",
+      "title": "Anthropic Stock Climbs As First IPO lockup Period Expires",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-12-15T15:25:23Z",
+      "link": "https://www.investors.com/news/technology/anthropic-stock-ipo-lock-up-expiration/?src=A00220&yptr=yahoo"
+    },
+    {
+      "ticker": "META",
+      "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-14T19:31:24Z",
+      "link": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html"
+    },
+    {
+      "ticker": "META",
+      "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
+      "publisher": "MarketBeat",
+      "published": "2026-12-15T15:35:00Z",
+      "link": "https://www.marketbeat.com/articles/cybersecurity-is-defying-the-tech-sell-off-3-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance"
+    },
+    {
+      "ticker": "META",
+      "title": "Nvidia Lets Amazon Buy Now, Pay in 364 Days",
+      "publisher": "GuruFocus.com",
+      "published": "2026-12-15T15:23:38Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lets-amazon-buy-now-152338285.html"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla wins EU approval for full self-driving, stock gains",
       "publisher": "Yahoo Finance Video",
-      "published": "2026-12-11T22:13:10Z",
-      "link": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html"
+      "published": "2026-12-15T15:36:49Z",
+      "link": "https://finance.yahoo.com/video/tesla-wins-eu-approval-for-full-self-driving-stock-gains-153649770.html"
     },
     {
-      "ticker": "NVDA",
-      "title": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027.",
-      "publisher": "Motley Fool",
-      "published": "2026-12-12T11:18:01Z",
-      "link": "https://www.fool.com/investing/2026/12/12/not-bitcoin-not-ethereum-this-will-be-the-top-cryptocurrency-of-2027/"
+      "ticker": "TSLA",
+      "title": "Tesla stock jumps after EU votes to approve Assisted Driving",
+      "publisher": "Yahoo Finance",
+      "published": "2026-12-15T12:59:02Z",
+      "link": "https://finance.yahoo.com/technology/article/tesla-stock-jumps-after-eu-votes-to-approve-assisted-driving-125902501.html"
     },
     {
-      "ticker": "NVDA",
-      "title": "Should You Buy Mastercard Stock With $10,000 in December?",
-      "publisher": "Motley Fool",
-      "published": "2026-12-12T11:18:01Z",
-      "link": "https://www.fool.com/investing/2026/12/12/should-you-buy-mastercard-stock-with-usd10-000-in-december/"
+      "ticker": "TSLA",
+      "title": "GM promotes Sterling Anderson to president, Mark Reuss to vice chair",
+      "publisher": "Investing.com",
+      "published": "2026-12-15T15:39:53Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/gm-promotes-sterling-anderson-president-153953904.html"
+    },
+    {
+      "ticker": "QQQ",
+      "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
+      "publisher": "MarketBeat",
+      "published": "2026-12-15T15:35:00Z",
+      "link": "https://www.marketbeat.com/articles/cybersecurity-is-defying-the-tech-sell-off-3-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance"
+    },
+    {
+      "ticker": "QQQ",
+      "title": "Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage)",
+      "publisher": "Investor's Business Daily",
+      "published": "2026-12-15T15:17:54Z",
+      "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-ppi-inflation-report-oracle-stock-orcl-earnings/?src=A00220&yptr=yahoo"
+    },
+    {
+      "ticker": "QQQ",
+      "title": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-15T14:34:32Z",
+      "link": "https://247wallst.com/investing/2026/12/15/vix-today-what-wall-streets-fear-gauge-is-telling-investors-at-the-opening-bell/"
+    },
+    {
+      "ticker": "XLI",
+      "title": "How Is Delta Air Lines' Stock Performance Compared to Other Industrial Stocks?",
+      "publisher": "Barchart",
+      "published": "2026-12-13T06:07:28Z",
+      "link": "https://www.barchart.com/story/news/9262438/how-is-delta-air-lines-stock-performance-compared-to-other-industrial-stocks"
     },
     {
       "ticker": "XLI",
@@ -292,11 +389,11 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/equity-sectors-look-best-positioned-144042994.html"
     },
     {
-      "ticker": "XLI",
-      "title": "GE Vernova Stock: Is GEV Outperforming the Industrial Sector?",
-      "publisher": "Barchart",
-      "published": "2026-12-08T04:57:57Z",
-      "link": "https://www.barchart.com/story/news/9179221/ge-vernova-stock-is-gev-outperforming-the-industrial-sector"
+      "ticker": "HYG",
+      "title": "Billionaire Alan Howard\u2019s Brevan Howard Reported a $13.6 Billion 13F Portfolio, and Options Make Up More Than Half of It",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-12T17:36:08Z",
+      "link": "https://247wallst.com/investing/2026/12/12/billionaire-alan-howards-brevan-howard-reported-a-13-6-billion-13f-portfolio-and-options-make-up-more-than-half-of-it/"
     },
     {
       "ticker": "HYG",
@@ -313,117 +410,25 @@
       "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da"
     },
     {
-      "ticker": "HYG",
-      "title": "What\u2019s the Tax Bill on $7,125 a Month in Dividend Income? The Taxable Account vs. Roth IRA Math",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-11-26T17:03:26Z",
-      "link": "https://247wallst.com/personal-finance/2026/11/26/whats-the-tax-bill-on-7125-a-month-in-dividend-income-the-taxable-account-vs-roth-ira-math/"
-    },
-    {
       "ticker": "MSFT",
-      "title": "Soaring prices of smartphones, laptops, and game consoles hit holiday shoppers' wallets thanks to AI",
+      "title": "December outages: From Principal Financial to Meta, a running list as AI hacking fears grow",
       "publisher": "Yahoo Finance",
-      "published": "2026-12-11T20:39:25Z",
-      "link": "https://finance.yahoo.com/technology/article/soaring-prices-of-smartphones-laptops-and-game-consoles-hit-holiday-shoppers-wallets-thanks-to-ai-203925209.html"
+      "published": "2026-12-14T19:31:24Z",
+      "link": "https://finance.yahoo.com/markets/article/december-outages-from-principal-financial-to-meta-a-running-list-as-ai-hacking-fears-grow-193124048.html"
     },
     {
       "ticker": "MSFT",
-      "title": "Will AI Agents Ever Pay in Crypto? Brian Armstrong's Case vs. Coinbase's Data",
-      "publisher": "BeInCrypto",
-      "published": "2026-12-12T08:16:15Z",
-      "link": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/?utm_source=yahoo&utm_medium=syndication"
+      "title": "Cybersecurity Is Defying the Tech Sell-Off: 3 Ways to Play It in 2027",
+      "publisher": "MarketBeat",
+      "published": "2026-12-15T15:35:00Z",
+      "link": "https://www.marketbeat.com/articles/cybersecurity-is-defying-the-tech-sell-off-3-ways-to-play-it-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance"
     },
     {
       "ticker": "MSFT",
-      "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
-      "publisher": "Stocktwits",
-      "published": "2026-12-12T05:57:57Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI"
-    },
-    {
-      "ticker": "META",
-      "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027",
-      "publisher": "Motley Fool",
-      "published": "2026-12-12T11:05:02Z",
-      "link": "https://www.fool.com/investing/2026/12/12/2-no-brainer-ai-stocks-to-buy-hand-over-fist-for-2027/"
-    },
-    {
-      "ticker": "META",
-      "title": "Opinion: \u201cThe Best Days of the AI Trade Are Now in the Rearview Mirror.\u201d Nvidia Holders, Brace Yourselves",
-      "publisher": "TIKR",
-      "published": "2026-12-12T08:36:09Z",
-      "link": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g"
-    },
-    {
-      "ticker": "META",
-      "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
-      "publisher": "Insider Monkey",
-      "published": "2026-12-12T02:19:09Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-just-scored-major-021909517.html"
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Tesla Has \u201cRelatively Flat Revenues, Declining Free Cash Flow,\u201d per a Top VC. Optimus and Cybercab Have to Fix That",
-      "publisher": "TIKR",
-      "published": "2026-12-12T09:51:00Z",
-      "link": "https://www.tikr.com/blog/tesla-has-relatively-flat-revenues-declining-free-cash-flow-per-a-top-vc-optimus-and-cybercab-have-to-fix-that?ref=yahoofinance&tlnk=yf-261212-478f8pg2"
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Ross Gerber Praises Rivian\u2019s Anthropic Claude Integration, Takes a Swipe at Tesla: \u2018Love the Direction\u2019",
-      "publisher": "Benzinga",
-      "published": "2026-12-12T04:30:05Z",
-      "link": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-praises-rivian-anthropic-043005349.html"
-    },
-    {
-      "ticker": "TSLA",
-      "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-      "publisher": "Motley Fool",
-      "published": "2026-12-12T03:35:02Z",
-      "link": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/"
-    },
-    {
-      "ticker": "JPM",
-      "title": "Correcties en aanvullingen",
-      "publisher": "The Wall Street Journal",
-      "published": "2026-12-12T02:53:00Z",
-      "link": "https://www.wsj.com/articles/corrections-amplifications-ce5ea943?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "ticker": "JPM",
-      "title": "Corrections et amplifications",
-      "publisher": "The Wall Street Journal",
-      "published": "2026-12-12T02:52:00Z",
-      "link": "https://www.wsj.com/articles/corrections-amplifications-ce5ea943?siteid=yhoof2&yptr=yahoo"
-    },
-    {
-      "ticker": "JPM",
-      "title": "17% Upside for AppLovin? JPMorgan Thinks So, and Here\u2019s How",
-      "publisher": "TIKR",
-      "published": "2026-12-12T00:35:30Z",
-      "link": "https://www.tikr.com/blog/20-upside-for-applovin-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261211-53rm9f9p"
-    },
-    {
-      "ticker": "SPY",
-      "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
+      "title": "Microsoft Stock Hits Its Lowest Since July After a Second Outage in 2 Days",
       "publisher": "24/7 Wall St.",
-      "published": "2026-12-11T19:33:20Z",
-      "link": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/"
-    },
-    {
-      "ticker": "SPY",
-      "title": "Skydance Stock Was the S&P 500\u2019s Best on a Brutal Day, and an Insider Is Buying",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-12-11T19:08:16Z",
-      "link": "https://247wallst.com/investing/2026/12/11/skydance-stock-was-the-sp-500s-best-on-a-brutal-day-and-an-insider-is-buying/"
-    },
-    {
-      "ticker": "SPY",
-      "title": "How Long Did 27 Market Sell-Offs Last?",
-      "publisher": "Trefis",
-      "published": "2026-12-11T17:26:48Z",
-      "link": "https://www.trefis.com/stock/spy/articles/633813/how-long-did-27-market-sell-offs-last/2026-12-11"
+      "published": "2026-12-15T15:08:00Z",
+      "link": "https://247wallst.com/investing/2026/12/15/microsoft-stock-hits-its-lowest-since-july-after-a-second-outage-in-2-days/"
     }
-  ],
-  "intraday_mark": true
+  ]
 }
