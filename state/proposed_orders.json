@@ -1,14 +1,8 @@
 [
   {
     "side": "sell",
-    "ticker": "AMZN",
-    "shares": 19.1344,
-    "reason": "HOLD / OBSERVE (score -2)"
-  },
-  {
-    "side": "sell",
     "ticker": "XLF",
     "shares": 85.7412,
-    "reason": "EXIT (score -3)"
+    "reason": "HOLD (under review) (score -3)"
   }
 ]
