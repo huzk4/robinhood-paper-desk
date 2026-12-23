@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "mode": "advisory",
-  "nav": 99941.74,
+  "nav": 99972.2,
   "cash": 90001.24,
-  "drawdown_from_peak": 0.0024,
+  "drawdown_from_peak": 0.0021,
   "halted": false,
   "macro": {
     "score": 1,
