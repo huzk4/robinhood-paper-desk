@@ -30,23 +30,35 @@
   "fills_today": [],
   "proposed_orders": [
     {
-      "side": "sell",
-      "ticker": "XLF",
-      "shares": 85.7412,
-      "reason": "HOLD (under review) (score -2)"
+      "side": "buy",
+      "ticker": "AAPL",
+      "shares": 23.1569,
+      "reason": "RE-ENTRY (new cycle) (score +2)"
+    },
+    {
+      "side": "buy",
+      "ticker": "XLE",
+      "shares": 128.9409,
+      "reason": "RE-ENTRY (new cycle) (score +3)"
+    },
+    {
+      "side": "buy",
+      "ticker": "XLI",
+      "shares": 47.1806,
+      "reason": "RE-ENTRY (new cycle) (score +2)"
     }
   ],
   "scores": {
     "AAPL": {
-      "total": 0,
+      "total": 2,
       "trend": 1,
-      "momentum": -2,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "momentum": 0,
+      "action": "RE-ENTRY (new cycle)",
+      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
     },
     "MSFT": {
-      "total": 0,
-      "trend": -1,
+      "total": 1,
+      "trend": 0,
       "momentum": 0,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
@@ -59,16 +71,16 @@
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "AMZN": {
-      "total": 4,
+      "total": 5,
       "trend": 2,
-      "momentum": 1,
+      "momentum": 2,
       "action": "HOLD (ride the cycle)",
       "rationale": "Bullish cycle intact (Trend and Momentum positive)."
     },
     "GOOGL": {
-      "total": 1,
+      "total": 2,
       "trend": -1,
-      "momentum": 1,
+      "momentum": 2,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
@@ -80,11 +92,11 @@
       "rationale": "Healthy trend but no fresh entry trigger."
     },
     "TSLA": {
-      "total": 0,
-      "trend": -1,
-      "momentum": 0,
-      "action": "RE-ENTRY (new cycle)",
-      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
+      "total": 3,
+      "trend": 1,
+      "momentum": 1,
+      "action": "WAIT (do not chase)",
+      "rationale": "Healthy trend but no fresh entry trigger."
     },
     "AVGO": {
       "total": 4,
@@ -94,32 +106,32 @@
       "rationale": "Healthy trend but no fresh entry trigger."
     },
     "JPM": {
-      "total": -3,
-      "trend": -2,
-      "momentum": -2,
+      "total": 0,
+      "trend": -1,
+      "momentum": 0,
       "action": "STAY OUT / AVOID",
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "V": {
-      "total": 3,
+      "total": 5,
       "trend": 2,
-      "momentum": 0,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "momentum": 2,
+      "action": "WAIT (do not chase)",
+      "rationale": "Healthy trend but no fresh entry trigger."
     },
     "UNH": {
-      "total": 0,
+      "total": 1,
       "trend": -1,
-      "momentum": 0,
+      "momentum": 1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XOM": {
-      "total": -2,
-      "trend": -1,
-      "momentum": -2,
-      "action": "STAY OUT / AVOID",
-      "rationale": "Negative structure and momentum, no signs of turning."
+      "total": 2,
+      "trend": 1,
+      "momentum": 0,
+      "action": "OBSERVE",
+      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "LLY": {
       "total": 0,
@@ -136,22 +148,22 @@
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "COST": {
-      "total": 0,
-      "trend": 1,
-      "momentum": -2,
+      "total": 2,
+      "trend": 2,
+      "momentum": -1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "SPY": {
-      "total": 1,
-      "trend": 0,
-      "momentum": 0,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "total": 4,
+      "trend": 1,
+      "momentum": 2,
+      "action": "WAIT (do not chase)",
+      "rationale": "Healthy trend but no fresh entry trigger."
     },
     "QQQ": {
-      "total": 2,
-      "trend": -1,
+      "total": 3,
+      "trend": 0,
       "momentum": 2,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
@@ -164,67 +176,67 @@
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
     "RSP": {
-      "total": 0,
+      "total": 3,
       "trend": 1,
-      "momentum": -2,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "momentum": 1,
+      "action": "WAIT (do not chase)",
+      "rationale": "Healthy trend but no fresh entry trigger."
     },
     "XLK": {
-      "total": 3,
+      "total": 2,
       "trend": 0,
-      "momentum": 2,
+      "momentum": 1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLE": {
-      "total": -1,
-      "trend": 0,
-      "momentum": -2,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "total": 3,
+      "trend": 1,
+      "momentum": 1,
+      "action": "RE-ENTRY (new cycle)",
+      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
     },
     "XLF": {
-      "total": -2,
-      "trend": -1,
-      "momentum": -2,
-      "action": "HOLD (under review)",
-      "rationale": "Weak structure and momentum, but no full exit trigger."
+      "total": 3,
+      "trend": 1,
+      "momentum": 1,
+      "action": "HOLD (ride the cycle)",
+      "rationale": "Bullish cycle intact (Trend and Momentum positive)."
     },
     "XLV": {
-      "total": 0,
-      "trend": 1,
-      "momentum": -2,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
-    },
-    "XLI": {
-      "total": 0,
-      "trend": -1,
+      "total": 3,
+      "trend": 2,
       "momentum": 0,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
+    "XLI": {
+      "total": 2,
+      "trend": -1,
+      "momentum": 2,
+      "action": "RE-ENTRY (new cycle)",
+      "rationale": "Rebound/reversal with healthy EMA structure: likely start of a new bullish cycle."
+    },
     "XLP": {
-      "total": 0,
-      "trend": 1,
+      "total": 1,
+      "trend": 2,
       "momentum": -2,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "XLY": {
-      "total": 0,
-      "trend": 1,
-      "momentum": -2,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "total": 4,
+      "trend": 2,
+      "momentum": 1,
+      "action": "WAIT (do not chase)",
+      "rationale": "Healthy trend but no fresh entry trigger."
     },
     "XLU": {
-      "total": -1,
-      "trend": 0,
-      "momentum": -2,
-      "action": "OBSERVE",
-      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
+      "total": 3,
+      "trend": 1,
+      "momentum": 1,
+      "action": "WAIT (do not chase)",
+      "rationale": "Healthy trend but no fresh entry trigger."
     },
     "HYG": {
       "total": 2,
@@ -235,15 +247,15 @@
     },
     "LQD": {
       "total": 0,
-      "trend": -1,
-      "momentum": 0,
+      "trend": 0,
+      "momentum": -1,
       "action": "OBSERVE",
       "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     },
     "TLT": {
-      "total": 0,
+      "total": -2,
       "trend": -1,
-      "momentum": 0,
+      "momentum": -2,
       "action": "STAY OUT / AVOID",
       "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
     },
@@ -251,179 +263,178 @@
       "total": -1,
       "trend": -2,
       "momentum": 0,
-      "action": "STAY OUT / AVOID",
-      "rationale": "Bearish momentum RELENTLESS, no fresh rebound trigger."
+      "action": "OBSERVE",
+      "rationale": "Mixed signals; no clear exhaustion or rebound trigger."
     }
   },
   "headlines": [
     {
-      "ticker": "META",
-      "title": "Amazon opens up to outside AI shopping agents \u2014 as long as they leave out rivals",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-21T17:48:00Z",
-      "link": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html"
-    },
-    {
-      "ticker": "META",
-      "title": "Stop buying crap: Stacy London's new rules of smart shopping",
-      "publisher": "Yahoo Finance Video",
-      "published": "2026-12-21T11:00:00Z",
-      "link": "https://finance.yahoo.com/video/stop-buying-crap-stacy-londons-110000419.html"
-    },
-    {
-      "ticker": "META",
-      "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
-      "publisher": "Motley Fool",
-      "published": "2026-12-21T22:20:15Z",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-google-parent-alphabet-rises-on-praise-for-gemini-helium-ai-model/"
-    },
-    {
       "ticker": "AMZN",
-      "title": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-21T21:16:24Z",
-      "link": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html"
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Amazon opens up to outside AI shopping agents \u2014 as long as they leave out rivals",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-21T17:48:00Z",
-      "link": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html"
-    },
-    {
-      "ticker": "AMZN",
-      "title": "Why nuclear power is the next frontier of the AI boom",
-      "publisher": "Yahoo Finance Video",
-      "published": "2026-12-21T14:57:36Z",
-      "link": "https://finance.yahoo.com/video/why-nuclear-power-is-the-next-frontier-of-the-ai-boom-145736301.html"
-    },
-    {
-      "ticker": "AVGO",
-      "title": "Oracle stock rises on AI trade optimism, US government data initiative",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-21T14:37:18Z",
-      "link": "https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html"
-    },
-    {
-      "ticker": "AVGO",
-      "title": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI",
-      "publisher": "Yahoo Finance",
-      "published": "2026-12-21T14:05:44Z",
-      "link": "https://finance.yahoo.com/markets/stocks/article/broadcom-stock-wavers-after-report-reveals-deeper-financial-ties-to-openai-140544391.html"
-    },
-    {
-      "ticker": "AVGO",
-      "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar \u2014 Here Are 4 Other Stock Picks For 2027",
-      "publisher": "Stocktwits",
-      "published": "2026-12-22T02:15:43Z",
-      "link": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo"
-    },
-    {
-      "ticker": "JPM",
-      "title": "JPMorgan Chase & Co, Bank of America Avoid Higher Capital Surcharges Next Year Under Fed Cap",
-      "publisher": "MT Newswires",
-      "published": "2026-12-21T23:51:37Z",
-      "link": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-co-bank-america-235137314.html"
-    },
-    {
-      "ticker": "JPM",
-      "title": "Fed holds JPMorgan, BofA capital surcharges flat through 2027",
-      "publisher": "Investing.com",
-      "published": "2026-12-21T23:30:22Z",
-      "link": "https://finance.yahoo.com/economy/policy/articles/fed-holds-jpmorgan-bofa-capital-233022373.html"
-    },
-    {
-      "ticker": "JPM",
-      "title": "Elon Musk\u2019s SpaceX Could Reach $500 in 2027, Says JPMorgan. Here\u2019s the One Shift Behind the Call",
-      "publisher": "24/7 Wall St.",
-      "published": "2026-12-21T17:59:01Z",
-      "link": "https://247wallst.com/investing/2026/12/21/elon-musks-spacex-could-reach-500-in-2027-says-jpmorgan-heres-the-one-shift-behind-the-call/"
-    },
-    {
-      "ticker": "V",
-      "title": "Visa (V) Remains Sole Card Network In Nine Regional Markets",
+      "title": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
       "publisher": "Simply Wall St.",
-      "published": "2026-12-21T20:06:25Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-remains-sole-card-200625423.html"
+      "published": "2026-12-25T22:07:07Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-cancels-45-220707874.html"
     },
     {
-      "ticker": "V",
-      "title": "Down On PayPal? Sell, Then Rebuy In A Month",
-      "publisher": "Trefis",
-      "published": "2026-12-21T19:00:09Z",
-      "link": "https://www.trefis.com/stock/pypl/articles/637205/down-on-paypal-sell-then-rebuy-in-a-month/2026-12-21"
+      "ticker": "AMZN",
+      "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
+      "publisher": "Motley Fool",
+      "published": "2026-12-25T20:11:01Z",
+      "link": "https://www.fool.com/investing/2026/12/25/should-you-buy-amazon-stock-after-u-s-retailers-fastest-holiday-sales-growth-since-2022/"
     },
     {
-      "ticker": "V",
-      "title": "If Visa Stock Looks Expensive, You Need To Read This",
-      "publisher": "Trefis",
-      "published": "2026-12-21T18:30:05Z",
-      "link": "https://www.trefis.com/stock/v/articles/636893/if-visa-stock-looks-expensive-you-need-to-read-this/2026-12-21"
-    },
-    {
-      "ticker": "XLK",
-      "title": "Which sector faces the clearest downside risk among US sectors in 2027?",
-      "publisher": "Investing.com",
-      "published": "2026-12-21T21:27:49Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-faces-clearest-downside-risk-212749197.html"
-    },
-    {
-      "ticker": "XLK",
-      "title": "Sector Update: Tech Stocks Decline Late Afternoon",
-      "publisher": "MT Newswires",
-      "published": "2026-12-21T20:50:02Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-decline-afternoon-205002280.html"
-    },
-    {
-      "ticker": "XLK",
-      "title": "Sector Update: Tech Stocks Decline Monday Afternoon",
-      "publisher": "MT Newswires",
-      "published": "2026-12-21T18:40:02Z",
-      "link": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-decline-monday-184002461.html"
-    },
-    {
-      "ticker": "XOM",
-      "title": "After XLE's Best Years, 8 Of 14 Lost Money",
-      "publisher": "Trefis",
-      "published": "2026-12-21T19:40:04Z",
-      "link": "https://www.trefis.com/stock/xle/articles/636998/xle-rose-40-in-a-year-after-14-such-years-8-lost-money-over-the-next-3/2026-12-21"
-    },
-    {
-      "ticker": "XOM",
-      "title": "Can Oil Majors Replace a $9,385 Yearly Income? A $250K Dividend Test",
+      "ticker": "AMZN",
+      "title": "\u201cThe Bulk Power Overhang Is Over\u201d: Why Generac Stock Keeps Surging",
       "publisher": "24/7 Wall St.",
-      "published": "2026-12-21T16:54:16Z",
-      "link": "https://247wallst.com/personal-finance/2026/12/21/can-250000-in-big-oil-dividends-ride-out-the-next-oil-price-crash/"
+      "published": "2026-12-25T18:02:49Z",
+      "link": "https://247wallst.com/investing/2026/12/25/the-bulk-power-overhang-is-over-why-generac-stock-keeps-surging/"
     },
     {
-      "ticker": "XOM",
-      "title": "Mizuho sees \"attractive entry point\" to buy this major oil stock",
-      "publisher": "Investing.com",
-      "published": "2026-12-21T15:01:29Z",
-      "link": "https://finance.yahoo.com/energy/articles/mizuho-sees-attractive-entry-point-150129074.html"
+      "ticker": "META",
+      "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-25T21:48:35Z",
+      "link": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/"
     },
     {
-      "ticker": "QQQ",
-      "title": "Anthropic, Inflation And Santa: 3 Things To Watch",
-      "publisher": "Trefis",
-      "published": "2026-12-21T20:30:04Z",
-      "link": "https://www.trefis.com/stock/ant/articles/636985/3-things-to-watch-this-week-anthropic-s-155-inflation-s-0-3-and-santa-s-3-year-miss/2026-12-21"
+      "ticker": "META",
+      "title": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-25T17:47:51Z",
+      "link": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/"
     },
     {
-      "ticker": "QQQ",
-      "title": "Equal Weight Beat The S&P 500. Switch Now?",
-      "publisher": "Trefis",
-      "published": "2026-12-21T19:00:09Z",
-      "link": "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21"
+      "ticker": "META",
+      "title": "Prediction: This Stock Could Double by the End of 2027",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-25T17:04:15Z",
+      "link": "https://247wallst.com/investing/2026/12/25/prediction-this-stock-could-double-by-the-end-of-2027/"
     },
     {
-      "ticker": "QQQ",
-      "title": "Exchange-Traded Funds Higher as US Equities Rise After Midday",
+      "ticker": "V",
+      "title": "PayPal Stock at 11 Times Earnings, Below a Rejected Buyout Price: Is It a Bargain?",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-25T19:02:05Z",
+      "link": "https://247wallst.com/investing/2026/12/25/paypal-stock-at-11-times-earnings-below-a-rejected-buyout-price-is-it-a-bargain/"
+    },
+    {
+      "ticker": "V",
+      "title": "Visa (V) Expanded Its Gaming Partnership Into Asia Pacific",
+      "publisher": "Simply Wall St.",
+      "published": "2026-12-25T17:06:57Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/visa-v-expanded-gaming-partnership-170657619.html"
+    },
+    {
+      "ticker": "V",
+      "title": "A $12 Billion Fund Has 22% of Its Stock Portfolio in Mastercard. Shares Have Climbed 24% Since Sept. 30",
+      "publisher": "TIKR",
+      "published": "2026-12-25T15:36:22Z",
+      "link": "https://www.tikr.com/blog/a-12-billion-fund-has-22-of-its-stock-portfolio-in-mastercard-shares-have-climbed-19-since-sept-30?ref=yahoofinance&tlnk=yf-261225-83q46mhh"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "How Investors Are Reacting To Broadcom (AVGO) AI Chip Growth",
+      "publisher": "Simply Wall St.",
+      "published": "2026-12-25T23:09:04Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/investors-reacting-broadcom-avgo-ai-230904051.html"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
+      "publisher": "Simply Wall St.",
+      "published": "2026-12-25T22:07:49Z",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-chip-growth-require-action-220749950.html"
+    },
+    {
+      "ticker": "AVGO",
+      "title": "The 3 Best Stocks to Buy Before the New Year",
+      "publisher": "Motley Fool",
+      "published": "2026-12-25T18:49:01Z",
+      "link": "https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/"
+    },
+    {
+      "ticker": "SPY",
+      "title": "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-25T20:59:03Z",
+      "link": "https://247wallst.com/personal-finance/2026/12/25/harry-markowitz-would-win-a-nobel-prize-for-the-math-of-investing-for-his-own-retirement-account-he-skipped-the-math-and-split-it-50-50/"
+    },
+    {
+      "ticker": "SPY",
+      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-25T20:32:44Z",
+      "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/"
+    },
+    {
+      "ticker": "SPY",
+      "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-25T18:32:33Z",
+      "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/"
+    },
+    {
+      "ticker": "XLY",
+      "title": "Sector Update: Consumer Stocks Higher in Afternoon Trading",
       "publisher": "MT Newswires",
-      "published": "2026-12-21T18:06:36Z",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-us-180636449.html"
+      "published": "2026-12-24T17:15:22Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-higher-afternoon-171522584.html"
+    },
+    {
+      "ticker": "XLY",
+      "title": "Sector Update: Consumer Stocks Advance Late Afternoon",
+      "publisher": "MT Newswires",
+      "published": "2026-12-23T20:57:44Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-205744122.html"
+    },
+    {
+      "ticker": "XLY",
+      "title": "Sector Update: Consumer Stocks Advance in Afternoon Trading",
+      "publisher": "MT Newswires",
+      "published": "2026-12-23T18:45:28Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-184528858.html"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "Tesla's new $29,990 car comes with an expensive catch",
+      "publisher": "TheStreet",
+      "published": "2026-12-25T19:03:00Z",
+      "link": "https://www.thestreet.com/automotive/tesla-29990-cybercab-monthly-subscription-cost-geographic-restrictions"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "\u2018Tesla FSD Is Mindblowing,\u2019 Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-25T17:07:17Z",
+      "link": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/"
+    },
+    {
+      "ticker": "TSLA",
+      "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
+      "publisher": "24/7 Wall St.",
+      "published": "2026-12-25T16:42:46Z",
+      "link": "https://247wallst.com/investing/2026/12/25/gm-is-about-to-beat-tesla-stock-two-years-in-a-row-for-the-first-time-since-its-2010-ipo/"
+    },
+    {
+      "ticker": "QQQ",
+      "title": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
+      "publisher": "Motley Fool",
+      "published": "2026-12-25T14:36:02Z",
+      "link": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/"
+    },
+    {
+      "ticker": "QQQ",
+      "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+      "publisher": "International Business Times",
+      "published": "2026-12-25T11:11:01Z",
+      "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217"
+    },
+    {
+      "ticker": "QQQ",
+      "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
+      "publisher": "MT Newswires",
+      "published": "2026-12-24T17:12:08Z",
+      "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html"
     }
-  ],
-  "intraday_mark": true
+  ]
 }
