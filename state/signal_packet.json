@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "mode": "advisory",
-  "nav": 100058.16,
+  "nav": 100044.62,
   "cash": 90001.24,
-  "drawdown_from_peak": 0.0012,
+  "drawdown_from_peak": 0.0014,
   "halted": false,
   "macro": {
     "score": 1,
@@ -436,5 +436,6 @@
       "published": "2026-12-24T17:12:08Z",
       "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html"
     }
-  ]
+  ],
+  "intraday_mark": true
 }
