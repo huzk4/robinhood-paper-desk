@@ -1,20 +1,14 @@
 [
   {
     "side": "buy",
-    "ticker": "AAPL",
-    "shares": 23.1569,
+    "ticker": "MSFT",
+    "shares": 17.2591,
     "reason": "RE-ENTRY (new cycle) (score +2)"
   },
   {
     "side": "buy",
-    "ticker": "XLE",
-    "shares": 128.9409,
+    "ticker": "XOM",
+    "shares": 49.5884,
     "reason": "RE-ENTRY (new cycle) (score +3)"
-  },
-  {
-    "side": "buy",
-    "ticker": "XLI",
-    "shares": 47.1806,
-    "reason": "RE-ENTRY (new cycle) (score +2)"
   }
 ]
