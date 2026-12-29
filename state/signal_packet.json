@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "mode": "advisory",
-  "nav": 100044.62,
+  "nav": 100042.81,
   "cash": 90001.24,
   "drawdown_from_peak": 0.0014,
   "halted": false,
@@ -430,5 +430,6 @@
       "published": "2026-12-29T00:19:50Z",
       "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS"
     }
-  ]
+  ],
+  "intraday_mark": true
 }
