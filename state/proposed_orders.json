@@ -1,14 +1,1 @@
-[
-  {
-    "side": "buy",
-    "ticker": "MSFT",
-    "shares": 17.2591,
-    "reason": "RE-ENTRY (new cycle) (score +2)"
-  },
-  {
-    "side": "buy",
-    "ticker": "XOM",
-    "shares": 49.5884,
-    "reason": "RE-ENTRY (new cycle) (score +3)"
-  }
-]
+[]
